@@ -19,10 +19,13 @@ If you have to change the date on the Pi:
 
 **To enable dynamic linking:**
 Both of these commands might take some time
+
     ./configure
     sudo make install    
+
 **To enable static linking:**
 Both of these commands might take some time
+
     ./configure --enable-static
     sudo make install
     sudo yum install zlib-static
