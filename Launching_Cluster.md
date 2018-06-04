@@ -1,9 +1,9 @@
 
 Do this 
 
-```C
-./launch.sh {clusterName}  /* cluster name is optional. Script will create a name if no name is included */
-```
+
+    ./launch.sh {clusterName}  /* cluster name is optional. Script will create a name if no name is included */
+
 
 List all clusters and gives status on the creation, or completion, of cluster 
 ```C
