@@ -30,3 +30,12 @@ Example:
 
 
 
+
+
+
+
+
+
+General instructions for launching a cluster
+https://d1.awsstatic.com/Projects/P4114756/deploy-elastic-hpc-cluster_project.pdf
+
