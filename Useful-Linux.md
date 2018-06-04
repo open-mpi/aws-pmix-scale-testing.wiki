@@ -20,3 +20,6 @@ Managing users
     getent group wheel
     usermod -aG wheel <user>
     su - <user>        //Switch users
+
+Remove a directory and all its files
+    rm -r -f <directory>
