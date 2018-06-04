@@ -1,8 +1,23 @@
+
+Do this 
 ```C
-/* Do this */
-if (NULL == foo) {
-/* Because if you have a typeo, this will be a compile error rather than a subtle bug */
-if (NULL = foo) {
+./launch.sh {clusterName}  /* cluster name is optional. Script will create a name if no name is included */
 ```
 
-![](file:///Users/dylan/Desktop/Screen%20Shot%202018-06-04%20at%2012.20.46%20PM.png)
+List all clusters and gives status of creation of cluster 
+```C
+cfncluster list
+cfncluster status {clusterName} 
+'''
+
+It will take approximately 20 mins to create the cluster. After it is created, the output of status will look something like this:
+```C
+Output:"MasterPublicIP"="54.203.96.159"
+Output:"MasterPrivateIP"="10.0.0.19"
+Output:"GangliaPublicURL"="http://54.203.96.159/ganglia/"
+Output:"GangliaPrivateURL"="http://10.0.0.19/ganglia/"
+'''
+
+
+
+
