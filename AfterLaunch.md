@@ -5,4 +5,4 @@ if (NULL == foo) {
 if (NULL = foo) {
 ```
 
-Screen Shot 2018-06-04 at 12.20.46 PM
+![](file:///Users/dylan/Desktop/Screen%20Shot%202018-06-04%20at%2012.20.46%20PM.png)
