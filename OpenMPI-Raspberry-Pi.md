@@ -12,9 +12,8 @@ I used this link: https://www.open-mpi.org/nightly/master/
     gunzip openmpi-master-X-Y.tar.gz
     tar -xvf openmpi-master-X-Y.tar
 
-
-
 If you have to change the date on the Pi:
+
     timedatectl set-time 'YYYY-MM-DD HH:MM:SS'
 ________________________________________________________________________________________________________________
 **To enable dynamic linking and run tests:**
