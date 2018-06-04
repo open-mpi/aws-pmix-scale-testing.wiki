@@ -1,6 +1,6 @@
 Useful Linux Commands!
 
-Use with care
+**Use with care**
 
     sudo -s
 
@@ -10,7 +10,7 @@ Important info
     hostname
     hostname -I
 
-Managing users
+**Managing users**
 
     useradd <user>
     passwd <user>
@@ -21,11 +21,11 @@ Managing users
     usermod -aG wheel <user>
     su - <user>        //Switch users
 
-Remove a directory and all its files
+**Remove a directory and all its files**
 
     rm -r -f <directory>
 
-Get name and info about kernel
+**Get name and info about kernel**
     
     uname -m
     uname -s
