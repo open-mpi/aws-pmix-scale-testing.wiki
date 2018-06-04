@@ -18,7 +18,16 @@ Output:"MasterPrivateIP"="MasterPrivateIP"
 Output:"GangliaPublicURL"="http://54.203.96.159/ganglia/"
 Output:"GangliaPrivateURL"="http://10.0.0.19/ganglia/"
 ```
-To SSH into the cluster you've just created, you'll need the MasterPublicIP
 
+Ideally, you'll be able to use the connect.sh script in aws-pmix-scale-testing repo to connect to the cfncluster instance. If not, follow the instructions below.
+
+To SSH into the cluster you've just created, you'll need the MasterPublicIP from the cfncluster status command
+```C
+ssh -i <path-to-key-pair-file> ec2-user@MasterIPAddress
+```
+Example:
+```C
+ssh -i ../MyAWSKeyPair.pem ec2-user@54.213.99.222
+```
 
 
