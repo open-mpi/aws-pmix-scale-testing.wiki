@@ -20,7 +20,7 @@ It will take approximately 20 mins to create the cluster, so the status command 
 
 Ideally, you'll be able to use the connect.sh script in aws-pmix-scale-testing repo to connect to the cfncluster instance. If not, follow the instructions below.
 
-To SSH into the cluster you've just created, you'll need the MasterPublicIP from the cfncluster status command
+To SSH into the cluster you've just created, you'll need the MasterPublicIP from the cfncluster status command from above. Then: 
 
     ssh -i <path-to-key-pair-file> ec2-user@MasterIPAddress
 
