@@ -1,0 +1,19 @@
+Useful Linux Commands!
+
+Use with car
+    sudo -s
+
+Important info
+    ethtool -P eth0    //MAC address (Permanent address)
+    hostname
+    hostname -I
+
+Managing users
+    useradd <user>
+    passwd <user>
+    userdel <user>     //Only deletes users account
+    userdel -r <user>  //Removes user, home folder, and their files
+
+    getent group wheel
+    usermod -aG wheel <user>
+    su - <user>        //Switch users
