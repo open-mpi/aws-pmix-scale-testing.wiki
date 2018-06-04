@@ -13,10 +13,12 @@ cfncluster status {clusterName}
 
 It will take approximately 20 mins to create the cluster. After it is created, the output of status will look something like this:
 ```C
-Output:"MasterPublicIP"="54.203.96.159"
-Output:"MasterPrivateIP"="10.0.0.19"
+Output:"MasterPublicIP"="MasterIPAddress"
+Output:"MasterPrivateIP"="MasterPrivateIP"
 Output:"GangliaPublicURL"="http://54.203.96.159/ganglia/"
 Output:"GangliaPrivateURL"="http://10.0.0.19/ganglia/"
 ```
+To SSH into the cluster you've just created, you'll need the MasterPublicIP
+
 
 
