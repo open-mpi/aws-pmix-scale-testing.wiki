@@ -22,4 +22,5 @@ Managing users
     su - <user>        //Switch users
 
 Remove a directory and all its files
+
     rm -r -f <directory>
