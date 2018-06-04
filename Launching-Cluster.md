@@ -12,7 +12,7 @@ List all clusters and gives status on the creation, or completion, of cluster
 
 It will take approximately 20 mins to create the cluster, so the status command might not give you the following output immediately. After it is created, the output of status will look something like this:
 
-    Output:"MasterPublicIP"="MasterIPAddress"
+    Output:"MasterPublicIP"="MasterPublicIP"
     Output:"MasterPrivateIP"="MasterPrivateIP"
     Output:"GangliaPublicURL"="http://54.203.96.159/ganglia/"
     Output:"GangliaPrivateURL"="http://10.0.0.19/ganglia/"
