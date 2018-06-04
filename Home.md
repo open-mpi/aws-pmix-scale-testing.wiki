@@ -1,6 +1,6 @@
 We have a small number of coding style guidelines for the group:
 
-* [[Initial Git setup|InitialGitSetup]]
+* [[Formatting Info|FormattingInfo]]
 
  * 4 space tabs.  No more, no less.
  * **NEVER** use actual tab characters; always use spaces.  Both emacs and vim have secret mojo that can automatically use spaces when you hit the `<TAB>` key.  This makes the code look the same in every browser, regardless of individual tab display settings.
