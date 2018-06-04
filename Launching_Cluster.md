@@ -5,7 +5,7 @@ Do this
 ./launch.sh {clusterName}  /* cluster name is optional. Script will create a name if no name is included */
 ```
 
-List all clusters and gives status of creation of cluster 
+List all clusters and gives status on the creation, or completion, of cluster 
 ```C
 cfncluster list
 cfncluster status {clusterName} 
