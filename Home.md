@@ -1,4 +1,4 @@
 # Wiki page
 
-* [[After Launch.sh|AfterLaunch]]
-* [[Formatting Info|FormattingInfo]]
+* [[Launching Cluster|Launching_Cluster]]
+* [[Formatting Info|Formatting_Info]]
