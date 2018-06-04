@@ -16,7 +16,7 @@ If you have to change the date on the Pi:
 
     timedatectl set-time 'YYYY-MM-DD HH:MM:SS'
 
-**_______________________________________________________________________________________________**
+**________________________________________________________________________________________________**
 
 **To enable dynamic linking and run tests:**
 Both of these commands might take some time
