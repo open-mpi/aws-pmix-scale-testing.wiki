@@ -11,3 +11,22 @@ I used this link: https://www.open-mpi.org/nightly/master/
     mv /home/tarballName /home/whatEverDirectoryYouWish      (It might not be necessary to move this file)
     gunzip openmpi-master-X-Y.tar.gz
     tar -xvf openmpi-master-X-Y.tar
+
+
+
+If you have to change the date on the Pi:
+    timedatectl set-time 'YYYY-MM-DD HH:MM:SS'
+
+**To enable dynamic linking:**
+Both of these commands might take some time
+    ./configure
+    sudo make install    
+**To enable static linking:**
+Both of these commands might take some time
+    ./configure --enable-static
+    sudo make install
+    sudo yum install zlib-static
+    sudo yum install glibc-static
+    
+   
+
