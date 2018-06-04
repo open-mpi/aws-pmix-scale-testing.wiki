@@ -16,7 +16,7 @@ If you have to change the date on the Pi:
 
     timedatectl set-time 'YYYY-MM-DD HH:MM:SS'
 
-**________________________________________________________________________________________________**
+**_______________________________________________________________________________________________**
 
 **To enable dynamic linking and run tests:**
 Both of these commands might take some time
@@ -38,7 +38,7 @@ Attempt to install all these packages: gcc, libtool automake autoconf, open-ssl,
 
 optionalCommands: --display-map, --oversubscribe (Allows you to add more jobs than there are cores)
 
-**____________________________________________________________________________________________________________**
+**_______________________________________________________________________________________________**
 
 **To enable static linking and run tests:**
 Both of these commands might take some time
