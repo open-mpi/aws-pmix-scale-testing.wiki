@@ -4,11 +4,15 @@ Useful Linux Commands!
 
     sudo -s
 
-Important info
+**Important info**
 
     ethtool -P eth0    //MAC address (Permanent address)
     hostname
     hostname -I
+    
+    uname -m           //Kernel information
+    uname -s
+    uname -r
 
 **Managing users**
 
@@ -25,8 +29,3 @@ Important info
 
     rm -r -f <directory>
 
-**Get name and info about kernel**
-    
-    uname -m
-    uname -s
-    uname -r
