@@ -1,6 +1,6 @@
 Downloading OpenMPI and getting it up and running on a Raspberry Pi
 
-This was done using CentOS
+This was done using CentOS on the RPi. You'll need some type of internet connection. 
 
     sudo yum install wget
     wget "Link of what you want to download"
