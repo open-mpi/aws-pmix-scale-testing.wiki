@@ -6,28 +6,27 @@ Do this
 
 
 List all clusters and gives status on the creation, or completion, of cluster 
-```C
-cfncluster list
-cfncluster status {clusterName} 
-```
+
+    cfncluster list
+    cfncluster status {clusterName} 
 
 It will take approximately 20 mins to create the cluster, so the status command might not give you the following output immediately. After it is created, the output of status will look something like this:
-```C
-Output:"MasterPublicIP"="MasterIPAddress"
-Output:"MasterPrivateIP"="MasterPrivateIP"
-Output:"GangliaPublicURL"="http://54.203.96.159/ganglia/"
-Output:"GangliaPrivateURL"="http://10.0.0.19/ganglia/"
-```
+
+    Output:"MasterPublicIP"="MasterIPAddress"
+    Output:"MasterPrivateIP"="MasterPrivateIP"
+    Output:"GangliaPublicURL"="http://54.203.96.159/ganglia/"
+    Output:"GangliaPrivateURL"="http://10.0.0.19/ganglia/"
+
 
 Ideally, you'll be able to use the connect.sh script in aws-pmix-scale-testing repo to connect to the cfncluster instance. If not, follow the instructions below.
 
 To SSH into the cluster you've just created, you'll need the MasterPublicIP from the cfncluster status command
-```C
-ssh -i <path-to-key-pair-file> ec2-user@MasterIPAddress
-```
+
+    ssh -i <path-to-key-pair-file> ec2-user@MasterIPAddress
+
 Example:
-```C
-ssh -i ../MyAWSKeyPair.pem ec2-user@54.213.99.222
-```
+
+    ssh -i ../MyAWSKeyPair.pem ec2-user@54.213.99.222
+
 
 
