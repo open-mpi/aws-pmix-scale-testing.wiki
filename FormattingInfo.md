@@ -1,3 +1,5 @@
+**This page is an example of formatting I'm using to learn how to create the wiki. Ignore it.**
+
  * 4 space tabs.  No more, no less.
  * **NEVER** use actual tab characters; always use spaces.  Both emacs and vim have secret mojo that can automatically use spaces when you hit the `<TAB>` key.  This makes the code look the same in every browser, regardless of individual tab display settings.
  * When comparing constants for equality or inequality, always put the constant on the left.  This is defensive programming: if you have a typo in the test and miss a "!" or "=", you'll get a compiler error.  For example:
