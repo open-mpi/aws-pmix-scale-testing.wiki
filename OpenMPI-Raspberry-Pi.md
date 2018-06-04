@@ -45,5 +45,15 @@ Both of these commands might take some time
     sudo yum install zlib-static
     sudo yum install glibc-static
     
-   
+    cd intoTheTarballFolder
+    cd examples
+    mpicc -static hello_c.c -o hello_c
+    ./hello_c
+    ldd ./hello_c
+    
+    which mpirun
+    mpirun -np 3 {optionalCommands} ./hello_c
+
+optionalCommands: --display-map, --oversubscribe (Allows you to add more jobs than there are cores)
+
 
