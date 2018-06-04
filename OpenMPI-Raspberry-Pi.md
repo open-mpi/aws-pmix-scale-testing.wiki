@@ -16,7 +16,7 @@ I used this link: https://www.open-mpi.org/nightly/master/
 
 If you have to change the date on the Pi:
     timedatectl set-time 'YYYY-MM-DD HH:MM:SS'
-
+________________________________________________________________________________________________________________
 **To enable dynamic linking and run tests:**
 Both of these commands might take some time
 
@@ -36,7 +36,7 @@ Attempt to install all these packages: gcc, libtool automake autoconf, open-ssl,
     mpirun -np 3 {optionalCommands} ./hello_c
 
 optionalCommands: --display-map, --oversubscribe (Allows you to add more jobs than there are cores)
-
+________________________________________________________________________________________________________________
 **To enable static linking and run tests:**
 Both of these commands might take some time
 
