@@ -11,7 +11,7 @@ cfncluster list
 cfncluster status {clusterName} 
 ```
 
-It will take approximately 20 mins to create the cluster. After it is created, the output of status will look something like this:
+It will take approximately 20 mins to create the cluster, so the status command might not give you the following output immediately. After it is created, the output of status will look something like this:
 ```C
 Output:"MasterPublicIP"="MasterIPAddress"
 Output:"MasterPrivateIP"="MasterPrivateIP"
