@@ -1,5 +1,5 @@
 # Wiki page
 
-* [[OpenMPI RPi|OpenMPI_Raspberry_Pi]]
+* [[OpenMPI RPi|OpenMPI-Raspberry-Pi]]
 * [[Launching Cluster|Launching_Cluster]]
 * [[Formatting Info|Formatting-Info]]
