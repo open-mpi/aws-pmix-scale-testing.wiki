@@ -1,14 +1,17 @@
 Useful Linux Commands!
 
-Use with car
+Use with care
+
     sudo -s
 
 Important info
+
     ethtool -P eth0    //MAC address (Permanent address)
     hostname
     hostname -I
 
 Managing users
+
     useradd <user>
     passwd <user>
     userdel <user>     //Only deletes users account
