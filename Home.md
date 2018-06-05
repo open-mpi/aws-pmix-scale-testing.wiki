@@ -3,6 +3,7 @@
 **Raspberry Pi**
 
 * [[OpenMPI RPi|OpenMPI-Raspberry-Pi]]
+* [[Java RPi (CentOS)|Java-RPi-CentOS]]
 
 **AWS**
 
