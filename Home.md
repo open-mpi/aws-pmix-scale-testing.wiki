@@ -1,10 +1,10 @@
 # Wiki page
 
-**Raspberry Pi**
+**Raspberry Pi (CentOS 7)**
 
-* [[OpenMPI RPi|OpenMPI-Raspberry-Pi]]
-* [[Java RPi (CentOS)|Java-RPi-CentOS]]
-* [[NFS RPi|NFS-Rpi]]
+* [[Install OpenMPI on RPi|OpenMPI-Raspberry-Pi]]
+* [[Install Java on RPi|Java-RPi-CentOS]]
+* [[Set up a NFS on RPi|NFS-Rpi]]
 
 **AWS**
 
