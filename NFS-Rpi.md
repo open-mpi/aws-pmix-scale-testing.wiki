@@ -54,7 +54,7 @@ Example:
             
 **After**
 
-If you reboot the client Raspberry Pi, it will unmount the NFS. Do make sure it automatically remounts on boot or reboot, follow these steps:
+If you reboot the client Raspberry Pi, it will unmount the NFS. To make sure it automatically remounts on boot or reboot, follow these steps:
 
 On the client machine:
  
