@@ -1,0 +1,40 @@
+NFS Server and Client Installation on CentOS 7
+
+**On Server**
+Complete commands using sudo. Otherwise just become root. 
+
+    yum install nfs-utils
+    cd <directory of NFS>           Ex: cd /opt
+    mkdir nfsshare                  
+    chmod -R 777 nfsshare
+    systemctl enable rpcbind nfs-server nfs-lock nfs-idmap
+    systemctl start rpcbind nfs-server nfs-lock nfs-idmap
+
+    vim /etc/exports               //File might not exist previously. This will create a new file
+
+To the exports file add:
+    
+    <directory of NFS> <IP of client>(rw,sync,no_root_squash,no_all_squash)
+
+Example:
+
+    /opt/nfsshare 10.0.34.*(rw,sync,no_root_squash,no_all_squash)
+
+This may be optional (Might be good just to do):
+
+    firewall-cmd --permanent --add-port=111/tcp
+    firewall-cmd --permanent --add-port=54302/tcp
+    firewall-cmd --permanent --add-port=20048/tcp
+    firewall-cmd --permanent --add-port=2049/tcp
+    firewall-cmd --permanent --add-port=46666/tcp
+    firewall-cmd --permanent --add-port=42955/tcp
+    firewall-cmd --permanent --add-port=875/tcp
+
+
+Continue with:
+    
+    systemctl restart nfs-server
+    exportfs -a
+    
+
+
