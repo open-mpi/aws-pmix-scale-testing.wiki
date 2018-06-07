@@ -68,4 +68,10 @@ Example:
 
     frambuesa:/opt/nfsshare /opt/nfsshare
 
+**To unmount**
+
+To unmount, on the client machine:
+
+    umount -f -l /mnt/myfolder
+
 
