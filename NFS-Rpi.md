@@ -14,7 +14,7 @@ Complete commands using sudo. Otherwise just become root.
 
 To the exports file add:
     
-    <directory of NFS> <IP of client>(rw,sync,no_root_squash,no_all_squash)
+    <directory of NFS> <IP of client but use syntax below>(rw,sync,no_root_squash,no_all_squash)
 
 Example:
 
