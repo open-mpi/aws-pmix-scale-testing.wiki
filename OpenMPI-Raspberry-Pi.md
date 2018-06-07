@@ -49,6 +49,10 @@ Both of these commands might take some time
     sudo make install
     sudo yum install zlib-static
     sudo yum install glibc-static
+    sudo yum install {Packages}
+
+Attempt to install all these packages: gcc, libtool automake autoconf, open-ssl, openssl, openssl-devel, gcc-g++, gcc-c++, gcc-fortran, man, gdb
+
     
     cd intoTheTarballFolder
     cd examples
