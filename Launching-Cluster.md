@@ -18,7 +18,17 @@ It will take approximately 20 mins to create the cluster, so the status command 
     Output:"GangliaPrivateURL"="http://10.0.0.19/ganglia/"
 
 
-Ideally, you'll be able to use the connect.sh script in aws-pmix-scale-testing repo to connect to the cfncluster instance. If not, follow the instructions below.
+Use the connect.sh script in aws-pmix-scale-testing repo to connect to the cfncluster instance. 
+
+    ./connect.sh <path-to-key-pair-file>
+
+Example:
+
+    ./connect.sh ../MyAWSKeyPair.pem
+
+Your existing clusters will populate and you can choose the one you'd like to use!
+
+If the connect.sh script isn't working, do the following below:
 
 To SSH into the cluster you've just created, you'll need the MasterPublicIP from the cfncluster status command from above. Then: 
 
