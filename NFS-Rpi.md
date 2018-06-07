@@ -1,5 +1,7 @@
 NFS Server and Client Installation on CentOS 7
 
+In this, if it says hostname you can use the IP of the machine and if it says the IP, you can use the hostname of the machine. They are interchangeable in this instance.
+
 **On Server:**
 
 Complete commands using sudo. Otherwise just become root. 
@@ -50,7 +52,20 @@ Example:
  
     mount -t nfs frambuesa:/opt/nfsshare /opt/nfsshare
             
+**After**
 
+If you reboot the client Raspberry Pi, it will unmount the NFS. Do make sure it automatically remounts on boot or reboot, follow these steps:
 
+On the client machine:
+ 
+    vim /etc/fstab
+
+At the bottom add:
+
+    <serverName>:<directory of NFS server> <directory name of NFS client>
+
+Example:
+
+    frambuesa:/opt/nfsshare /opt/nfsshare
 
 
