@@ -29,7 +29,7 @@ This may be optional (Might be good just to do):
     firewall-cmd --permanent --add-port=46666/tcp
     firewall-cmd --permanent --add-port=42955/tcp
     firewall-cmd --permanent --add-port=875/tcp
-
+    firewall-cmd --reload
 
 Continue with:
     
