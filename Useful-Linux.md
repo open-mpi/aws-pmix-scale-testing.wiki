@@ -28,4 +28,9 @@ Useful Linux Commands!
 **Remove a directory and all its files**
 
     rm -r -f <directory>
+**List Stuff**
+
+List directories in a directory
+
+    ls -d */
 
