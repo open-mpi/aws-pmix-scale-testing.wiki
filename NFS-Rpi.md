@@ -10,7 +10,7 @@ Complete commands using sudo. Otherwise just become root.
     systemctl enable rpcbind nfs-server nfs-lock nfs-idmap
     systemctl start rpcbind nfs-server nfs-lock nfs-idmap
 
-    vim /etc/exports               //File might not exist previously. This will create a new file
+    vim /etc/exports      //File might not exist previously. This will create a new file
 
 To the exports file add:
     
