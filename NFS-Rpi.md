@@ -5,8 +5,7 @@ NFS Server and Client Installation on CentOS 7
 Complete commands using sudo. Otherwise just become root. 
 
     yum install nfs-utils
-    cd <directory of NFS>           Ex: cd /opt
-    mkdir nfsshare                  
+    mkdir <directory of NFS>           Ex: mkdir /opt/nfsshare                 
     chmod -R 777 nfsshare
     systemctl enable rpcbind nfs-server nfs-lock nfs-idmap
     systemctl start rpcbind nfs-server nfs-lock nfs-idmap
