@@ -74,4 +74,9 @@ To unmount, on the client machine:
 
     umount -f -l /mnt/myfolder
 
+**Also useful**
+
+On client:
+
+    showmount -e <NFS server>
 
