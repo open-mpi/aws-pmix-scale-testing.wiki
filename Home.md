@@ -5,6 +5,7 @@
 * [[Install OpenMPI on RPi|OpenMPI-Raspberry-Pi]]
 * [[Install Java on RPi|Java-RPi-CentOS]]
 * [[Set up a NFS on RPi|NFS-Rpi]]
+* [[Mpirun stuff|Mpirun-stuff]]
 
 **AWS**
 
