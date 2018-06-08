@@ -1,6 +1,6 @@
 NFS Server and Client Installation on CentOS 7
 
-In this, if it says hostname you can use the IP of the machine and if it says the IP, you can use the hostname of the machine. They are interchangeable in this instance.
+In this, if it says hostname you can use the IP of the machine and if it says the IP, you can use the hostname of the machine. They are interchangeable in this instance. It's preferable to use a hostname as that won't change. Static IPs are also very helpful
 
 **On Server:**
 
