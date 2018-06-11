@@ -85,7 +85,7 @@ On client:
 
 I was having a lot of trouble mounting once I get a dedicated hostname. What I believe fixed it was this:
 
-    cd /etc/hosts
+    vim /etc/hosts
 
 To the host file add this:
 
