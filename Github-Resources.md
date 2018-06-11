@@ -27,3 +27,7 @@ Github Learning:
 
     git commit -a -m "Message"
     git push origin master
+
+    git pull origin master    //Pulls_updates from github
+
+    git remote add origin "web_link.git"
