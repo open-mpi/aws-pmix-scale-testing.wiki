@@ -17,7 +17,7 @@ If a line comes up saying something along the lines of not found:
     PATH=$PATH:/opt/nfsshare/build/bin
     export PATH
 
-No try 
+Now try 
 
     which mpirun       //Or which orterun
 
