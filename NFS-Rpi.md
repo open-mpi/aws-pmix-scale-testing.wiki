@@ -99,3 +99,5 @@ Here is what my whole /etc/hosts file looked like when it was complete:
 
     (I added)
     10.0.33.0/24     frutilla 
+
+https://www.howtoforge.com/tutorial/setting-up-an-nfs-server-and-client-on-centos-7/
