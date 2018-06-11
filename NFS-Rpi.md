@@ -93,7 +93,9 @@ To the host file add this:
 
 Here is what my whole /etc/hosts file looked like when it was complete:
 
+    (Was in here previously)
     127.0.0.1        localhost andAWholeBunchOfJunk
     ::1              localhost andAWholeBunchOfJunk
 
+    (I added)
     10.0.33.0/24     frutilla 
