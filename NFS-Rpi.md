@@ -37,7 +37,7 @@ This may be optional (Might be good just to do):
 Continue with:
     
     systemctl restart nfs-server
-    exportfs -a
+    exportfs -arv                   //Exports contents in /etc/exports into another file that NFS server will use. Make sure to run this command when you update /etc/exports  
     
 **On Client**
 
