@@ -34,3 +34,8 @@ List directories in a directory
 
     ls -d */
 
+**Adding to Path**
+
+    echo $PATH
+    PATH=$PATH:<Directory path>
+    export PATH
