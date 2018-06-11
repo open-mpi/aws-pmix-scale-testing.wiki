@@ -9,6 +9,7 @@ Complete commands using sudo. Otherwise just become root.
     yum install nfs-utils
     mkdir <directory of NFS>           Ex: mkdir /opt/nfsshare                 
     chmod -R 777 nfsshare
+    chown nfsnobody:nfsnobody /directory   Ex: chown nfsnobody:nfsnobody /opt/nfsshare
     systemctl enable rpcbind nfs-server nfs-lock nfs-idmap
     systemctl start rpcbind nfs-server nfs-lock nfs-idmap
 
