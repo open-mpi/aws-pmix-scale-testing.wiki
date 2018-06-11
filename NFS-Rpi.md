@@ -81,3 +81,19 @@ On client:
 
     showmount -e <NFS server>
 
+**Issues**
+
+I was having a lot of trouble mounting once I get a dedicated hostname. What I believe fixed it was this:
+
+    cd /etc/hosts
+
+To the host file add this:
+
+    <your IP, but make the last digit 0>/24    <hostname> 
+
+Here is what my whole /etc/hosts file looked like when it was complete:
+
+    127.0.0.1        localhost andAWholeBunchOfJunk
+    ::1              localhost andAWholeBunchOfJunk
+
+    10.0.33.0/24     frutilla 
