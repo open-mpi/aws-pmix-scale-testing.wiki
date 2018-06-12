@@ -24,7 +24,7 @@ Protocol: TCP(6)
 
 Port Range: 3306
 
-Source: The source needs to be the group ID (security group) of your cfncluster master node. It'll say which one this is in the group ID. 
+Source: The source needs to be the group ID (security group) of your cfncluster master node. It'll say which one this is in the group ID above. 
 
 Description: (Empty)
 
