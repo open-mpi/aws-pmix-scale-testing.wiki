@@ -14,6 +14,8 @@ Useful Linux Commands!
     uname -s
     uname -r
 
+    cat /etc/os-release
+
 **Managing users**
 
     useradd <user>
