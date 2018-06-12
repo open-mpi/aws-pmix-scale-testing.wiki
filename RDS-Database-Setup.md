@@ -31,3 +31,10 @@ Description: (Empty)
 
 Now, download the MySQL Workbench:
 
+https://dev.mysql.com/downloads/workbench/?utm_source=tuicool
+
+Once you have the MySQL WorkBench Up, use either command+u (MAC) or hit the plus button by MySQL Connections. 
+
+Then follow this youtube video. (It'll make more sense than me trying to explain)
+
+https://www.youtube.com/watch?v=V3hHM56qf80
