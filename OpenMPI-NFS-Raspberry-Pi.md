@@ -5,9 +5,9 @@ Download the tarball into the shared folder (How to do that here: https://github
 
     ./configure --prefix=/opt/nfsshare/build --enable-static --enable-orterun-prefix-by-default  
 
-The --prefix stores the files in the build folder. The path (in this example /opt/nfsshare/build) can be to where ever you'd like. The default path is /usr/local/bin I believe. --enable-static allows for static building. And --enable-orterun-prefix-by-default is supposed to set the path so frutilla could execute the mpirun/orterun commands. However, it did not work for me. 
+The --prefix stores the files in the build folder. The path (in this example /opt/nfsshare/build) can be to where ever you'd like. The default path is /usr/local/bin I believe. --enable-static allows for static building. And --enable-orterun-prefix-by-default is supposed to set the path for the client so it could execute the mpirun/orterun commands. However, it did not work for me. 
 
-To check if the path is set correctly:
+To check if the path is set correctly (on either the server or client):
 
     which mpirun          //Or which orterun
 
