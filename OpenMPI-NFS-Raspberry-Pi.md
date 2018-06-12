@@ -23,6 +23,8 @@ Now try
 
 And a path to those commands should pop up. If it doesn't, find the directory the mpirun and orterun directories are held in and set the path to there. 
 
+There is another path called **LD_LIBRARY_PATH**, do the same step for it that you did to PATH and make sure it points to the openmpi and orterun directories. 
+
 To run the server as a master node and the other as a slave node, we need to find the openmpi-default-hostfile on the server.
 
     cd /opt/nfsshare/build/etc/openmpi-default-hostfile
