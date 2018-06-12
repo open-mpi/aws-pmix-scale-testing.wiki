@@ -14,3 +14,5 @@ I attempted to access the RDS database directly but wasn't able to. To connect t
 Once the EC2 instance is created, in the AWS management console, search for VPC. Once in the VPC console group, on the left side, find the "Security Groups"
 
 Find the Security Group relating to the RDS database. In the group name it will typically say if the security group was created by the rds-launch-wizard. Also check the description column as the RDS description had the date it was created. 
+
+Click the rds security group. At the bottom a number of tabs pop up. Click the inbound rules and then edit followed by add another rule. 
