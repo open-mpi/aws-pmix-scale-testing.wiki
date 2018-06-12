@@ -4,9 +4,8 @@ RDS Database Setup and Connection
 Sign in to your AWS account first and then go to this link (Or navigate to the RDS AWS console yourself): 
 https://us-west-2.console.aws.amazon.com/rds/home?region=us-west-2
 
-Launch a DB Instance
-Click the MySQL option and at the bottom, if you are using the free tier, check that box as well. 
-For the most part go through and accept all of the defaults and begin the instance. 
+Launch a DB Instance. Click the MySQL option and at the bottom, if you are using the free tier, check that box as well. Go through and accept all of the defaults and create the instance (Change anything if you'd like, I just used all defaults).
+
 Go to the RDS AWS Console and wait till it say available.
 
 I attempted to access the RDS database directly but wasn't able to. To connect to the database you'll have to create an EC2 instance as RDS is accessed through an AWS EC2 instance. 
