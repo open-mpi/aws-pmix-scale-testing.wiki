@@ -1,7 +1,7 @@
 RDS Database Setup and Connection
 
 
-Sign in to your AWS account first: 
+Sign in to your AWS account first and then go to this link (Or navigate to the RDS AWS console yourself): 
 https://us-west-2.console.aws.amazon.com/rds/home?region=us-west-2
 
 Launch a DB Instance
