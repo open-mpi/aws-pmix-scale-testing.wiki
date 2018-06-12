@@ -16,3 +16,10 @@ Once the EC2 instance is created, in the AWS management console, search for VPC.
 Find the Security Group relating to the RDS database. In the group name it will typically say if the security group was created by the rds-launch-wizard. Also check the description column as the RDS description had the date it was created. 
 
 Click the rds security group. At the bottom a number of tabs pop up. Click the inbound rules and then edit followed by add another rule. 
+
+Here the rule that allowed me to connect to my DB instance
+Type: MySQL/Aurora(3306)
+Protocol: TCP(6)
+Port Range: 3306
+Source: The source needs to be the group ID (security group) of your cfncluster master node. It'll say which one this is in the group ID. 
+Description: (Empty)
