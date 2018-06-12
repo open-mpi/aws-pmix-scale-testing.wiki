@@ -21,4 +21,30 @@ Now try
 
     which mpirun       //Or which orterun
 
-And a path to those commands should pop up
+And a path to those commands should pop up. If it doesn't, find the directory the mpirun and orterun directories are held in and set the path to there. 
+
+To run the server as a master node and the other as a slave node, we need to find the openmpi-default-hostfile on the server.
+
+    cd /opt/nfsshare/build/etc/openmpi-default-hostfile
+    sudo vim openmpi-default-hostfile
+
+To the bottom of this file, just add the hostname of your client or the IP address. 
+
+To check if the configuration is working, create a file as follows (I called mine runsOn.sh)
+
+    vim runsOn.sh
+
+Add
+
+    #!/bin/sh
+    echo "Machine test: $HOSTNAME"
+
+Change permissions
+
+    chmod 755 runsOn.sh
+
+Then use MPI to run
+
+    mpirun -np 3 /opt/nfsshare/tests/runsOn.sh
+
+And the output should come up with the hostname or IP of your client. 
