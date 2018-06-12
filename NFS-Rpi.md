@@ -23,7 +23,7 @@ Example:
 
     /opt/nfsshare 10.0.34.*(rw,sync,no_root_squash,no_all_squash)
 
-This may be optional (Might be good just to do):
+Firewall set up:
 
     firewall-cmd --permanent --add-port=111/tcp
     firewall-cmd --permanent --add-port=54302/tcp
@@ -101,6 +101,12 @@ Here is what my whole /etc/hosts file looked like when it was complete:
     10.0.33.0/24     frutilla 
 
 
+
+I was also having issues with the firewall at some point in this process. So I shut it down...here's how to do that if you'd like (I shut it down on both the server and client)
+
+    systemctl disable firewalld
+    systemctl stop firewalld
+    systemctl status firewalld     //Will say inactive
 
 **Can help guide as well**
 
