@@ -36,4 +36,4 @@ Once you have the MySQL WorkBench Up, use either command+u (MAC) or hit the plus
 
 Then follow this youtube video. (It'll make more sense than me trying to explain)
 
-https://www.youtube.com/watch?v=V3hHM56qf80
+https://www.youtube.com/watch?v=saX75fTwh0M
