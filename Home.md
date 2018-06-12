@@ -11,6 +11,7 @@
 **AWS**
 
 * [[Launching CfnCluster using aws-pmix-scale-testing scripts|Launching-Cluster]]
+* [[RDS Database Setup|RDS-Database-Setup]]
 
 **Other**
 
