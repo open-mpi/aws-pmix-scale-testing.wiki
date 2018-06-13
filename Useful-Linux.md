@@ -41,3 +41,6 @@ List directories in a directory
     echo $PATH
     PATH=$PATH:<Directory path>
     export PATH
+
+    
+    echo 'PATH=$PATH:/opt/openmpi/bin' >> /etc/bashrc      //Another way to add path
