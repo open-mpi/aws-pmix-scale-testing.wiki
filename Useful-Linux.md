@@ -44,3 +44,16 @@ List directories in a directory
 
     
     echo 'PATH=$PATH:/opt/openmpi/bin' >> /etc/bashrc      //Another way to add path
+
+**Symlinks**
+
+    ln -s /path/to/file /path/to/link/area
+    
+    Ex:    ln -s /home/dylan/aws-pmix/mysqlauth.sh /home/dylan/aws-pmix/backend/shared/mysqlauth.sh
+    
+    ls -Al    //In directory you created symlink. Should look something like this:
+    lrwxrwxrwx 1 dylan users   47 Jun 12 12:02 mysqlauth.sh -> /home/dylan/aws-pmix-scale-testing/mysqlauth.sh
+
+The arrow pointing to the file path is the symlink. To delete a symlink, go into the directory with the symlink and:
+
+    rm fileName
