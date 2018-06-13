@@ -47,7 +47,7 @@ List directories in a directory
 
 **Symlinks**
 
-    ln -s /path/to/file /path/to/link/area
+    ln -s /full/path/to/file /full/path/to/link/area
     
     Ex:    ln -s /home/dylan/aws-pmix/mysqlauth.sh /home/dylan/aws-pmix/backend/shared/mysqlauth.sh
     
@@ -57,3 +57,4 @@ List directories in a directory
 The arrow pointing to the file path is the symlink. To delete a symlink, go into the directory with the symlink and:
 
     rm fileName
+    Ex:  rm mysqlauth.sh
