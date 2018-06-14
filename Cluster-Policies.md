@@ -43,8 +43,9 @@ Find this policy at this link: http://cfncluster.readthedocs.io/en/latest/iam.ht
 
 _CfnclusterUserPolicy_
 
-Find this policy at this link: http://cfncluster.readthedocs.io/en/latest/iam.html
-Copy the matching CfnClusterUserPolicy and you'll need to get your AWS ACCOUNT ID. To do this, make sure you are on the AWS site. In the upper right click "Support", then "Support Center". At the top, there is an "Account number:123456789". Copy that as that is your AWS ACCOUNT ID. 
+Find the JSON for this policy at this link: http://cfncluster.readthedocs.io/en/latest/iam.html
+
+Copy the JSON under CfnClusterUserPolicy and copy it into the new policy window. You'll also need to get your AWS ACCOUNT ID and put it into the policy. To do this, make sure you are on the AWS site. In the upper right click "Support", then "Support Center". At the top, there is an Account number followed by a number. That number is your AWS ACCOUNT ID. Copy it and replace it in your policy. 
 
 _bucketsPolicy_
 
