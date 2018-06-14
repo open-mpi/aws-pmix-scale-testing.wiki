@@ -21,6 +21,17 @@ Now try
 
     which mpirun       //Or which orterun
 
+To make things easier:
+
+    cd ~
+    vim .bashrc
+    export PATH=$PATH:/path                        //Add to end of file
+    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/path  //Add to end of file and save
+    
+    source .bashrc
+    which mpirun          //Should be good to go now
+
+
 And a path to those commands should pop up. If it doesn't, find the directory the mpirun and orterun directories are held in and set the path to there. 
 
 There is another path called **LD_LIBRARY_PATH**, do the same step for it that you did to PATH and make sure it points to the openmpi and orterun directories. 
