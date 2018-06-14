@@ -25,12 +25,14 @@ Once you click create a policy, there are two tabs, you want the one that says J
 
 For help as well: http://cfncluster.readthedocs.io/en/latest/iam.html
 
-CloudFormationDeleteStack
+_CloudFormationDeleteStack_
 
-CfnclusterUserPolicy
+Find this policy at this link: http://cfncluster.readthedocs.io/en/latest/iam.html
 
+_CfnclusterUserPolicy_
 
-bucketsPolicy
+Find this policy at this link: http://cfncluster.readthedocs.io/en/latest/iam.html
+_bucketsPolicy_
 
     {
         "Version": "2012-10-17",
