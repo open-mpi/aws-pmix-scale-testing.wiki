@@ -25,7 +25,20 @@ Once you click create a policy, there are two tabs, you want the one that says J
 
 For help as well: http://cfncluster.readthedocs.io/en/latest/iam.html
 
-_CloudFormationDeleteStack_
+CloudFormationDeleteStack
+
+    {
+        "Version": "2012-10-17",
+        "Statement": [
+            {
+                "Effect": "Allow",
+                "Action": [
+                    "cloudformation:DeleteStack"
+                ],
+                "Resource": "*"
+            }
+        ]
+    }
 
 Find this policy at this link: http://cfncluster.readthedocs.io/en/latest/iam.html
 
