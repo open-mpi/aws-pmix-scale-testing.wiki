@@ -40,7 +40,7 @@ bucketsPolicy
                     "s3:*"
                 ],
                 "Resource": [
-                    "arn:aws:s3:::ompibuildsnmc"
+                    "arn:aws:s3:::<bucketName>"
                 ],
                 "Effect": "Allow"
             },
@@ -49,7 +49,7 @@ bucketsPolicy
                     "s3:*"
                 ],
                 "Resource": [
-                    "arn:aws:s3:::ompitestsnmc"
+                    "arn:aws:s3:::<bucketName>"
                 ],
                 "Effect": "Allow"
             }
