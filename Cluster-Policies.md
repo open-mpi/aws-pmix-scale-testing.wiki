@@ -6,7 +6,7 @@ Once that's done, there should be a user in the table. Click on the user and the
 
 
 
-**AWS pre configure policies**
+**AWS IAM Pre-configured Policies**
 
 Under the permissions for users there are two sections. Attached directly and Attached from group. This is what I have:
 
@@ -19,7 +19,7 @@ Attached from group:
 
     AdministratorAccess
 
-**Policies I added**
+**Created Policies**
 
 Once you click create a policy, there are two tabs, you want the one that says JSON. Once you add the text, "Review policy" and you'll be able to create it and add it. 
 
@@ -72,6 +72,10 @@ _bucketsPolicy_
         ]
     }
 
+
+**Roles**
+
+**S3 Bucket Policies**
 
 
 Don't forget the IAM Roles (Will add stuff later once things are working...)
