@@ -1,0 +1,58 @@
+Cluster Policies are difficult. This is what I did:
+
+In the AWS console navigate to IAM. On the left side of the page click on "Users". Add a user (Look up a tutorial or something). 
+
+Once that's done, there should be a user in the table. Click on the user and then click "Add Permissions". There are three options at the top about permissions, click on "Attach existing policies directly". There are two separate things that need to be done. First, in the search bar, search for the policies below under the "AWS pre-configured policies" and add them to the user. Second, use the create policy button to create policies and add in the text below. 
+
+
+
+**AWS pre configure policies**
+
+Under the permissions for users there are two sections. Attached directly and Attached from group. This is what I have:
+
+Attached directly:
+
+    AmazonSQSFullAccess
+    IAMUserChangePassword
+
+Attached from group:
+
+    AdministratorAccess
+
+**Policies I added**
+
+Once you click create a policy, there are two tabs, you want the one that says JSON. Once you add the text, "Review policy" and you'll be able to create it and add it. 
+
+For help as well: http://cfncluster.readthedocs.io/en/latest/iam.html
+
+CloudFormationDeleteStack
+
+CfnclusterUserPolicy
+
+
+bucketsPolicy
+
+    {
+        "Version": "2012-10-17",
+        "Statement": [
+            {
+                "Action": [
+                    "s3:*"
+                ],
+                "Resource": [
+                    "arn:aws:s3:::ompibuildsnmc"
+                ],
+                "Effect": "Allow"
+            },
+            {
+                "Action": [
+                    "s3:*"
+                ],
+                "Resource": [
+                    "arn:aws:s3:::ompitestsnmc"
+                ],
+                "Effect": "Allow"
+            }
+        ]
+    }
+
