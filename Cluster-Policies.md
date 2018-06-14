@@ -72,3 +72,6 @@ _bucketsPolicy_
         ]
     }
 
+
+
+Don't forget the IAM Roles (Will add stuff later once things are working...)
