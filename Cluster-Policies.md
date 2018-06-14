@@ -23,9 +23,8 @@ Attached from group:
 
 Once you click create a policy, there are two tabs, you want the one that says JSON. Once you add the text, "Review policy" and you'll be able to create it and add it. 
 
-For help as well: http://cfncluster.readthedocs.io/en/latest/iam.html
 
-CloudFormationDeleteStack
+_CloudFormationDeleteStack_
 
     {
         "Version": "2012-10-17",
@@ -45,6 +44,8 @@ Find this policy at this link: http://cfncluster.readthedocs.io/en/latest/iam.ht
 _CfnclusterUserPolicy_
 
 Find this policy at this link: http://cfncluster.readthedocs.io/en/latest/iam.html
+Copy the matching CfnClusterUserPolicy and you'll need to get your AWS ACCOUNT ID. To do this, make sure you are on the AWS site. In the upper right click "Support", then "Support Center". At the top, there is an "Account number:123456789". Copy that as that is your AWS ACCOUNT ID. 
+
 _bucketsPolicy_
 
     {
