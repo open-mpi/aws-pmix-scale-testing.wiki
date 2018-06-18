@@ -12,7 +12,7 @@
 
 * [[Launching CfnCluster using aws-pmix-scale-testing scripts|Launching-Cluster]]
 * [[RDS Database Setup|RDS-Database-Setup]]
-* [[Cluster Policies|Cluster-Policies]]
+* [[Cluster Policies, users, and roles|Cluster-Policies-Users-Roles]]
 * [[Upload to buckets|Bucket-uploads]]
 
 **Other**
