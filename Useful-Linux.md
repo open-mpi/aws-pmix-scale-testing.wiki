@@ -38,6 +38,7 @@ Useful Linux Commands!
 List directories in a directory
 
     ls -d */
+    file <filename>                //Tells you what type of file it is
 
 **Adding to Path**
 
