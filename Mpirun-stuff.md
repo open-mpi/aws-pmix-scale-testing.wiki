@@ -1,13 +1,20 @@
 Using mpirun once OpenMPI is built
 
     which mpirun
-    mpirun -np 3 ./hello_c
-    mpirun -np 3 --display-map ./hello_c
-    mpirun -np 3 --oversubscribe ./hello_c
+    mpirun -np 3 /full/path/to/file/hello_c
+    mpirun -np 3 --display-map /full/path/to/file/hello_c
+    mpirun -np 3 --oversubscribe /full/path/to/file/hello_c
     
-Edit the openmpi-default-hostfile in /usr/local/etc and add IP:4 or just the hostname at the end.
+Edit the openmpi-default-hostfile in the nfsshare folder and add IP:4 or just the hostname at the end.
+My openmpi-default-hostfile is located at /opt/nfsshare/build/etc.
 
 Example:
  
-    10.0.0.0:4
+    <IP address>:4           //OR
     frutilla
+
+A great way to check where your tests/jobs are running is to create a runs on script:
+    
+    runsOn.sh
+    #!/bin/sh
+    echo "Machine test: $HOSTNAME"
