@@ -10,7 +10,7 @@ An interesting youtube tutorial. Explains basic concepts extremely well:
 
 https://www.youtube.com/watch?v=BCQHnlnPusY
 
-Github Learning: 
+Github Commands: 
 
     git config --global user.name "username"
     git config --global user.email email@email.com
