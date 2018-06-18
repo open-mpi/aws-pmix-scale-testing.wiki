@@ -4,7 +4,7 @@ Policies are difficult. This is what I did:
 
 In the AWS console find the IAM console. On the left side of the page click on "Users". Then "Add user" (Look up a tutorial or something) and create a user. 
 
-Once that's done, there should be a user in the table. Click on the user and then click "Add Permissions". There are three options at the top about permissions, click on "Attach existing policies directly". There are two separate things that need to be done. First, in the search bar, search for the policies  that are listed below under the "AWS Pre-configured Policies" section and add them to the user. Second, use the create policy button to create policies and add in the text below. 
+
 
 
 
