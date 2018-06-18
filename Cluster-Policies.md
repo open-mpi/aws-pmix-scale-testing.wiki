@@ -12,7 +12,7 @@ If there is not a group already, go to groups, create an "admin" group and add "
 
 ### Policies
 
-Click the "Policies" tab on the left hand side of the page. Here you'll create a policy for each of the bolded code blocks below. The general process is as follows: Click "Create policy". Under the JSON tab, copy and paste the code. There are certain sections (That should be obvious) that you'll have to fill in with your own information. Then, give your policy the given name and "Create policy".
+Click the "Policies" tab on the left hand side of the page. Here you'll create a policy for each of the bolded code blocks below. The general process is as follows: Click "Create policy". Under the JSON tab, copy and paste the code. There are certain sections (That should be obvious) that you'll have to fill in with your own information. Then, give your policy the given name and click "Create policy".
 
 **cfnClusterS3ReadWritePolicy**
 
