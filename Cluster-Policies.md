@@ -158,7 +158,7 @@ Click the "Policies" tab on the left hand side of the page. Here you'll create a
 
 ### Roles
 
-Next, on the left side, click on the "Roles" option. Then "Create role". The service you'll choose for the role is "EC2". Click next and go to permissions. You'll now add three policies through the use of the search bar. They are: 
+Next, on the left side, click on the "Roles" option. Then "Create role". The service you'll choose for the role is "EC2". Click next and go to permissions. You'll now add six policies through the use of the search bar. They are: 
 
     AmazonSQSFullAccess
     AmazonS3FullAccess
@@ -173,89 +173,3 @@ You'll also need to add the policies you just created:
 Once finished, give the Role the name: _cfnClusterRole_
 
 The most important part, is that in your aws-pmix-scale-testing directory where you intend to launch the cluster from, edit the "config" file and under the "[cluster default]" section, you'll NEED to add "ec2_iam_role=cfnClusterRole". It references the role you just created. 
-
-
-
-
-
-
-
-
-
-
-
-
-**AWS IAM Pre-configured Policies**
-
-Under the permissions for users there are two sections. Attached directly and Attached from group. This is what I have:
-
-Attached directly:
-
-    AmazonSQSFullAccess
-    IAMUserChangePassword
-
-Attached from group:
-
-    AdministratorAccess
-
-**Created Policies**
-
-Once you click create a policy, there are two tabs, you want the one that says JSON. Once you add the text, "Review policy" and you'll be able to create it and add it. 
-
-
-_CloudFormationDeleteStack_
-
-    {
-        "Version": "2012-10-17",
-        "Statement": [
-            {
-                "Effect": "Allow",
-                "Action": [
-                    "cloudformation:DeleteStack"
-                ],
-                "Resource": "*"
-            }
-        ]
-    }
-
-Find this policy at this link: http://cfncluster.readthedocs.io/en/latest/iam.html
-
-_CfnclusterUserPolicy_
-
-Find the JSON for this policy at this link: http://cfncluster.readthedocs.io/en/latest/iam.html
-
-Copy the JSON under CfnClusterUserPolicy and copy it into the new policy window. You'll also need to get your AWS ACCOUNT ID and put it into the policy. To do this, make sure you are on the AWS site. In the upper right click "Support", then "Support Center". At the top, there is an Account number followed by a number. That number is your AWS ACCOUNT ID. Copy it and replace it in your policy. 
-
-_bucketsPolicy_
-
-    {
-        "Version": "2012-10-17",
-        "Statement": [
-            {
-                "Action": [
-                    "s3:*"
-                ],
-                "Resource": [
-                    "arn:aws:s3:::<bucketName>"
-                ],
-                "Effect": "Allow"
-            },
-            {
-                "Action": [
-                    "s3:*"
-                ],
-                "Resource": [
-                    "arn:aws:s3:::<bucketName>"
-                ],
-                "Effect": "Allow"
-            }
-        ]
-    }
-
-
-**Roles**
-
-**S3 Bucket Policies**
-
-
-Don't forget the IAM Roles (Will add stuff later once things are working...)
