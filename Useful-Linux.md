@@ -35,9 +35,7 @@ Useful Linux Commands!
 
 **List Stuff**
 
-List directories in a directory
-
-    ls -d */
+    ls -d */                       //List directories in a directory
     file <filename>                //Tells you what type of file it is
 
 **Adding to Path**
