@@ -6,6 +6,20 @@ In the AWS console find the IAM console. On the left side of the page click on "
 
 If there is not a group already, go to groups, create an "admin" group and add "AdministratorAccess" to it.
 
+Next, on the left side, click on the "Roles" option. Then "Create role". The service you'll choose for the role is "EC2". Click next and go to permissions. You'll now add three policies through the use of the search bar. They are: 
+
+    AmazonSQSFullAccess
+    AmazonS3FullAccess
+    AmazonDynamoDBFullAccess
+
+Next, in the bottom right hand corner, click inline policy. We will add three of these policies. The general process is "Add inline policy". Then click on the "JSON" tab. 
+
+
+
+
+
+
+
 
 
 
