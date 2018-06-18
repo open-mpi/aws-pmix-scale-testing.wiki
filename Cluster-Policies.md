@@ -12,6 +12,49 @@ If there is not a group already, go to groups, create an "admin" group and add "
 
 ### Policies
 
+Click the "Policies" tab on the left hand side of the page. Here you'll create a policy for each of the bolded code blocks below. The general process is as follows: Click "Create policy". Under the JSON tab, copy and paste the code. There are certain sections (That should be obvious) that you'll have to fill in with your own information. Then, give your policy the given name and "Create policy".
+
+**cfnClusterS3ReadWritePolicy**
+
+    {
+        "Version": "2012-10-17",
+        "Statement": [
+            {
+                "Action": [
+                    "s3:*"
+                ],
+                "Resource": [
+                    "arn:aws:s3:::<bucketName>"
+                ],
+                "Effect": "Allow"
+            },
+            {
+                "Action": [
+                    "s3:*"
+                ],
+                "Resource": [
+                    "arn:aws:s3:::<bucketName>"
+                ],
+                "Effect": "Allow"
+            }
+        ]
+    }
+
+**AWSCloudFormationDeleteStack**
+
+    {
+        "Version": "2012-10-17",
+        "Statement": [
+            {
+                "Effect": "Allow",
+                "Action": [
+                    "cloudformation:DeleteStack"
+                ],
+                "Resource": "*"
+            }
+        ]
+    }
+
 ### Roles
 
 Next, on the left side, click on the "Roles" option. Then "Create role". The service you'll choose for the role is "EC2". Click next and go to permissions. You'll now add three policies through the use of the search bar. They are: 
@@ -20,7 +63,15 @@ Next, on the left side, click on the "Roles" option. Then "Create role". The ser
     AmazonS3FullAccess
     AmazonDynamoDBFullAccess
 
-Give the Role the name: _cfnClusterRole_
+You'll also need to add the policies you just created:
+
+    cfnClusterS3ReadWritePolicy
+    AWSCloudFormationDeleteStack
+    cfnClusterPolicy
+
+Once finished, give the Role the name: _cfnClusterRole_
+
+The most important part, is that in your aws-pmix-scale-testing directory where you intend to launch the cluster from, edit the "config" file and under the "[cluster default]" section, you'll NEED to add "ec2_iam_role=cfnClusterRole". It references the role you just created. 
 
 
 
