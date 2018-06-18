@@ -25,9 +25,26 @@ Github Commands:
     git remote -v
     git status
 
+    git mv README.md README      //Renames a file
+    git branch <branchName>      //Creates a new branch
+    git checkout <branchName>    //Switches to branch
+    git branch -d <branchName>   //Deletes branch
+
+    git merge <branchName>       //Make sure you checkout master first so you merge <branchName> into master
+                                 //After git merge, conflicts may pop up
+    git status
+    
+    git branch                   //Tells you working branch
+    git branch -v
+    git branch --merged          //OR --no-merged
+
     git commit -a -m "Message"
     git push origin master
 
-    git pull origin master    //Pulls_updates from github
+
+    git pull origin master       //Pulls updates from github
+                                 //OR
+    git fetch master
+    git merge master             //First fetch and then merge from github
 
     git remote add origin "web_link.git"
