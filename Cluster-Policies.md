@@ -2,7 +2,9 @@
 
 Policies are difficult. This is what I did:
 
-In the AWS console find the IAM console. On the left side of the page click on "Users". Then "Add user" (Look up a tutorial or something) and create a user. 
+In the AWS console find the IAM console. On the left side of the page click on "Users". Then "Add user" (Look up a tutorial or something) and create a user. If you are prompted to create a group, create an "admin" group and attach a policy: "AdministratorAccess". Then, add your user to the group.
+
+If there is not a group already, go to groups, create an "admin" group and add "AdministratorAccess" to it.
 
 
 
