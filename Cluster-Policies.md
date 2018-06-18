@@ -55,7 +55,7 @@ Click the "Policies" tab on the left hand side of the page. Here you'll create a
         ]
     }
 
-**cfnClusterPolicy**
+**cfnClusterPolicy**  (I had to tab every line but I don't believe I made a mistake)
 
     {
         "Version": "2012-10-17",
