@@ -2,9 +2,17 @@
 
 Policies are difficult. This is what I did:
 
+### Users
+
 In the AWS console find the IAM console. On the left side of the page click on "Users". Then "Add user" (Look up a tutorial or something) and create a user. If you are prompted to create a group, create an "admin" group and attach a policy: "AdministratorAccess". Then, add your user to the group.
 
+### Groups
+
 If there is not a group already, go to groups, create an "admin" group and add "AdministratorAccess" to it.
+
+### Policies
+
+### Roles
 
 Next, on the left side, click on the "Roles" option. Then "Create role". The service you'll choose for the role is "EC2". Click next and go to permissions. You'll now add three policies through the use of the search bar. They are: 
 
@@ -12,7 +20,8 @@ Next, on the left side, click on the "Roles" option. Then "Create role". The ser
     AmazonS3FullAccess
     AmazonDynamoDBFullAccess
 
-Next, in the bottom right hand corner, click inline policy. We will add three of these policies. The general process is "Add inline policy". Then click on the "JSON" tab. 
+Give the Role the name: _cfnClusterRole_
+
 
 
 
