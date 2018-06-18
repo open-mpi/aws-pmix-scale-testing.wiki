@@ -8,7 +8,7 @@ In the AWS console find the IAM console. On the left side of the page click on "
 
 ### Groups
 
-If there is not a group already, go to groups, create an "admin" group and add "AdministratorAccess" to it.
+If there is not a group already, go to groups, create an "admin" group and add "AdministratorAccess" to it. Also, if not already done, add your user to the group.
 
 ### Policies
 
