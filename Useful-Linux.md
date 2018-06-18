@@ -27,9 +27,12 @@ Useful Linux Commands!
     usermod -aG wheel <user>
     su - <user>        //Switch users
 
-**Remove a directory and all its files**
+**Directories**
 
-    rm -r -f <directory>
+    rm -r -f <directory>           //Removes all files from directory
+    cp -a /source/. /dest/         //-a preserves all file attribures and symlinks
+                                   //. at the end allows to copy all files and folders including hidden ones
+
 **List Stuff**
 
 List directories in a directory
