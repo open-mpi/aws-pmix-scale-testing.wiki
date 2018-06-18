@@ -36,7 +36,6 @@ Useful Linux Commands!
 **List Stuff**
 
     ls -d */                       //List directories in a directory
-    file <filename>                //Tells you what type of file it is
 
 **Adding to Path**
 
@@ -60,3 +59,8 @@ The arrow pointing to the file path is the symlink. To delete a symlink, go into
 
     rm fileName
     Ex:  rm mysqlauth.sh
+
+**Figure out what stuff is**
+
+    type <command>                //Tells you what type of command it is    
+    file <filename>               //Tells you what type of file it is
