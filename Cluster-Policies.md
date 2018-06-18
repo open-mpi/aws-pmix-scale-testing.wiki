@@ -1,4 +1,6 @@
-Cluster Policies are difficult. This is what I did:
+## This needs to be completely reworked
+
+Policies are difficult. This is what I did:
 
 In the AWS console find the IAM console. On the left side of the page click on "Users". Then "Add user" (Look up a tutorial or something) and create a user. 
 
