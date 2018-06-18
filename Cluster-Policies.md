@@ -55,6 +55,107 @@ Click the "Policies" tab on the left hand side of the page. Here you'll create a
         ]
     }
 
+**cfnClusterPolicy**
+
+    {
+        "Version": "2012-10-17",
+        "Statement": [
+            {
+                "Action": [
+                    "ec2:AttachVolume",
+                    "ec2:DescribeInstanceAttribute",
+                    "ec2:DescribeInstanceStatus",
+                    "ec2:DescribeInstances"
+                ],
+                "Resource": [
+                    "*"
+                ],
+                "Effect": "Allow",
+                "Sid": "EC2"
+            },
+            {
+                "Action": [
+                    "dynamodb:ListTables"
+                ],
+                "Resource": [
+                    "*"
+                ],
+                "Effect": "Allow",
+                "Sid": "DynamoDBList"
+            },
+            {
+                "Action": [
+                    "sqs:SendMessage",
+                    "sqs:ReceiveMessage",
+                    "sqs:ChangeMessageVisibility",
+                    "sqs:DeleteMessage",
+                    "sqs:GetQueueUrl"
+                ],
+                "Resource": [
+                    "*"
+                ],
+                "Effect": "Allow",
+                "Sid": "SQSQueue"
+            },
+            {
+                "Action": [
+                    "autoscaling:DescribeAutoScalingGroups",
+                    "autoscaling:TerminateInstanceInAutoScalingGroup",
+                    "autoscaling:SetDesiredCapacity"
+                ],
+                "Resource": [
+                    "*"
+                ],
+                "Effect": "Allow",
+                "Sid": "Autoscaling"
+            },
+            {
+                "Action": [
+                    "cloudwatch:PutMetricData"
+                ],
+                "Resource": [
+                    "*"
+                ],
+                "Effect": "Allow",
+                "Sid": "CloudWatch"
+            },
+            {
+                "Action": [
+                    "dynamodb:PutItem",
+                    "dynamodb:Query",
+                    "dynamodb:GetItem",
+                    "dynamodb:DeleteItem",
+                    "dynamodb:DescribeTable"
+                ],
+                "Resource": [
+                    "*"
+                ],
+                "Effect": "Allow",
+                "Sid": "DynamoDBTable"
+            },
+            {
+                "Action": [
+                    "sqs:ListQueues"
+                ],
+                "Resource": [
+                    "*"
+                ],
+                "Effect": "Allow",
+                "Sid": "SQSList"
+            },
+            {
+                "Action": [
+                    "logs:*"
+                ],
+                "Resource": [
+                    "arn:aws:logs:*:*:*"
+                ],
+                "Effect": "Allow",
+                "Sid": "CloudWatchLogs"
+            }
+        ]
+    }
+
 ### Roles
 
 Next, on the left side, click on the "Roles" option. Then "Create role". The service you'll choose for the role is "EC2". Click next and go to permissions. You'll now add three policies through the use of the search bar. They are: 
