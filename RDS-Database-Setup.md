@@ -1,4 +1,4 @@
-## Didn't actually get this to work
+## Didn't actually get this to work. Read if you want though. There's tutorials online
 
 RDS Database Setup and Connection
 
