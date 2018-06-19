@@ -32,6 +32,7 @@ Useful Linux Commands!
     rm -r -f <directory>           //Removes all files from directory
     cp -a /source/. /dest/         //-a preserves all file attribures and symlinks
                                    //. at the end allows to copy all files and folders including hidden ones
+    chown -R username:groupname *    Ex: chown -R jenkins:users *    //changes all ownership in file
 
 **List Stuff**
 
