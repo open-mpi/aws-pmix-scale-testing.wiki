@@ -65,3 +65,4 @@ The arrow pointing to the file path is the symlink. To delete a symlink, go into
 
     type <command>                //Tells you what type of command it is    
     file <filename>               //Tells you what type of file it is
+    printenv | less               //Prints environment variables
