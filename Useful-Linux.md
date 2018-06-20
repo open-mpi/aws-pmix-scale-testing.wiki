@@ -71,5 +71,6 @@ The arrow pointing to the file path is the symlink. To delete a symlink, go into
 
     date
     time
-    https://stackoverflow.com/questions/21721875/store-date-variable-in-bash-script
+
+https://stackoverflow.com/questions/21721875/store-date-variable-in-bash-script
     
