@@ -44,7 +44,8 @@ Useful Linux Commands!
     PATH=$PATH:<Directory path>
     export PATH
 
-    
+    export PATH=$PATH:<Directory path>                     //All in one command    
+
     echo 'PATH=$PATH:/opt/openmpi/bin' >> /etc/bashrc      //Another way to add path
 
 **Symlinks**
