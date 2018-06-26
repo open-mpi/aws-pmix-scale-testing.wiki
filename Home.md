@@ -15,6 +15,7 @@
 * [[Cluster Policies, users, and roles|Cluster-Policies]]
 * [[Upload to buckets|Bucket-uploads]]
 * [[Integrating AWS and Jenkins|AWS-and-Jenkins]]
+* [[InfluxDB|InfluxDB]]
 
 **Other**
 
