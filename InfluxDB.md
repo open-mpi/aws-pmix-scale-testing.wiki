@@ -38,7 +38,11 @@ To run the service in the background:
 
 
 
-**Problems**
+**Problem A**
+
+Solved with:
+
+https://github.com/influxdata/influxdb/issues/4824
 
 One of my problems was that influxdb.service status was active (running) but I couldn't access the database. The problem ended up being permissions. For me personally, the permissions were wrong in the /var/opt/influxdb folder. To fix it: 
 
