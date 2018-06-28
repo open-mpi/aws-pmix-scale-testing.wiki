@@ -72,6 +72,6 @@ You'll see:
     WantedBy=multi-user.target
     Alias=influxd.service
 
-The important lines being the User=influxdb and Group=influxdb. The service is started by an influxdb user which is created. So the permissions have to reflect that the influxdb user is running the show. 
+The important lines being the User=influxdb and Group=influxdb. The service is started by an influxdb user which is created when using the service. So the permissions have to reflect that the "influxdb" user is running the show. 
 
 
