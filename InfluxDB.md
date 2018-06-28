@@ -29,6 +29,45 @@ To start the database all you'll need to do is type "influxd" into the command l
 
 To run the service in the background:
 
-    cp /usr/lib/influxdb/scripts/influxdb.service /etc/systemd/system/influxdb.service
+    cp /usr/lib/influxdb/scripts/influxdb.service /etc/systemd/system/influxdb.service.
+    systemctl reload-daemon
+    systemctl enable influxdb.service
+    systemctl start influxdb.service
+    systemctl status influxdb.service
+
+
+
+
+**Problems**
+
+One of my problems was that influxdb.service status was active (running) but I couldn't access the database. The problem ended up being permissions. For me personally, the permissions were wrong in the /var/opt/influxdb folder. To fix it: 
+
+    chown -R influxdb:influxdb /var/opt/influxdb
+
+If you look in the "influxdb.service" file
+
+    less /etc/systemd/system/influxdb.service
+
+You'll see: 
+
+    [Unit]
+    Description=InfluxDB is an open-source, distributed, time series database
+    Documentation=https://docs.influxdata.com/influxdb/
+    After=network-online.target
+
+    [Service]
+    User=influxdb
+    Group=influxdb
+    LimitNOFILE=65536
+    EnvironmentFile=-/etc/default/influxdb
+    ExecStart=/usr/bin/influxd -config /etc/influxdb/influxdb.conf $INFLUXD_OPTS
+    KillMode=control-group
+    Restart=on-failure
+
+    [Install]
+    WantedBy=multi-user.target
+    Alias=influxd.service
+
+The important lines being the User=influxdb and Group=influxdb. The service is started by an influxdb user which is created. So the permissions have to reflect that the influxdb user is running the show. 
 
 
