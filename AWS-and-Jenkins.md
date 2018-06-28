@@ -1,1 +1,1 @@
-On the right side of the page, you'll want to click "Manage Jenkins" and then from your options "Configure System".
+On the left side of the page, you'll want to click "Manage Jenkins" and then from your options "Configure System".
