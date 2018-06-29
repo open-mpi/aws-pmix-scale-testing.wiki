@@ -172,4 +172,8 @@ You'll also need to add the policies you just created:
 
 Once finished, give the Role the name: _cfnClusterRole_
 
-The most important part, is that in your aws-pmix-scale-testing directory where you intend to launch the cluster from, edit the "config" file and under the "[cluster default]" section, you'll NEED to add "ec2_iam_role=cfnClusterRole". It references the role you just created. 
+The most important part, is that in your aws-pmix-scale-testing directory where you intend to launch the cluster from, edit the "config" file and under the "[cluster default]" section, you'll NEED to make sure "ec2_iam_role=cfnClusterRole" is included. The creation of the cluster references this roles and uses the policies attached to it.
+
+
+
+Updated 6-29-2018 
