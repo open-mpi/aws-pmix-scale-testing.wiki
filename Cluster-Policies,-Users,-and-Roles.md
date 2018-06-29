@@ -172,7 +172,7 @@ You'll also need to add the policies you just created:
 
 Once finished, give the Role the name: _cfnClusterRole_
 
-The most important part, is that in your aws-pmix-scale-testing directory where you intend to launch the cluster from, edit the "config" file and under the "[cluster default]" section, you'll NEED to make sure "ec2_iam_role=cfnClusterRole" is included. The creation of the cluster references this roles and uses the policies attached to it.
+The most important part, is that in your aws-pmix-scale-testing directory where you intend to launch the cluster from, edit the "config" file and under the "[cluster default]" section, you'll NEED to make sure "ec2_iam_role=cfnClusterRole" is included. The creation of the cluster references this roles and uses the policies attached to it. (This step will be completed later as there is a chance you haven't cloned the repo yet and there may be no config file yet)
 
 ### Security Credentials (Credentials for IAM users)
 
