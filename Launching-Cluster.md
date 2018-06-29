@@ -28,7 +28,7 @@ Example:
 
 Your existing clusters will populate and you can choose the one you'd like to connect to.
 
-If the connect.sh script isn't working, do the following below:
+To connect to the instance manually:
 
 To SSH into the cluster you've just created, you'll need the MasterPublicIP from the cfncluster status command from above. Then: 
 
