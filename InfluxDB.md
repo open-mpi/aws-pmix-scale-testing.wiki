@@ -3,7 +3,7 @@ At the time of writing this, for the ARM architecture, there wasn't an RPM we co
 
 
 
-Grab the nightly tarball from here (In the InfluxDB base box, select nightly and then at the bottom is an ARM link):
+Grab the nightly tarball from here (In the InfluxDB Time Series Data Storage box, select nightly and then at the bottom is an ARM link):
 
 https://portal.influxdata.com/downloads
 
