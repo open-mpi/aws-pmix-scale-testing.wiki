@@ -1,6 +1,6 @@
 This was set up on OpenSuse. It should work on other OS as well. 
 
-Clone Peter Gottesman's work. The aws-pmix-scale-testing repository from github into an appropriate folder. 
+Clone Peter Gottesman's work. The aws-pmix-scale-testing repository from github into an appropriate folder. **I will be assuming you clone aws-pmix-scale-testing into your home directory**
 
     git clone https://github.com/open-mpi/aws-pmix-scale-testing
 
