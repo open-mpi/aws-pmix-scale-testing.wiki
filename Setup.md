@@ -22,7 +22,7 @@ Head to AWS and under Services find "VPC". Select "Your VPCs" on the left. "Crea
 
 Next, on the left side, click "Subnets". Then "Create subnet". Give it a name and in the VPC drop down, select the VPC you just created. Selected the Availability Zone you are in (Or leave No Preference). For "IPv4 CIDR block", put "10.0.0.0/24".
 
-### AWS Cli configuration
+### AWS CLI configuration
 
     aws configure
 
