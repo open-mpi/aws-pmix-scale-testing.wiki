@@ -36,6 +36,9 @@ This is where you'll need your AWS Access Key ID and Secret Access Key. [[Here|C
 Next, you'll need to configure CfnCluster:
 
     cfncluster configure 
+    ctrl + z               
+    ls -l                  //In the home directory, there should now be a .cfncluster folder
+    cd .cfncluster
 
 ### Buckets
 
