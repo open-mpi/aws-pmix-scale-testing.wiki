@@ -1,6 +1,6 @@
 ## Policies are important
 
-Policies are also difficult, they are important though. For uploads to the database you need these policies to allow it access. Here's what I had so I could use the scripts:
+Policies are difficult, they important. For uploads to S3 they are necessary. Here's what I had so I could use the scripts:
 
 ### Users
 
