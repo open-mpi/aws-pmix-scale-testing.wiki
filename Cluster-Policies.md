@@ -8,11 +8,11 @@ Find and go to the "IAM" service through the search bar or drop down Services ta
 
 ### Groups
 
-Go to "Groups" on the left side of the page. If there is not a group already, create an "admin" group and add "AdministratorAccess" to it. Also, if not already done, add your user to the group. (Go to Users, click on your user, find the Groups tab and add to group)
+Go to "Groups" on the left side of the page. If there is not a group already, create an "admin" group and add "AdministratorAccess" to it. Also, if not already done, add your user to the group. (Go to Users, click on your user, find the Groups tab and "Add users to groups")
 
 ### Policies
 
-Click the "Policies" tab on the left hand side of the page. Here you'll create a policy for each of the bolded code blocks below. The general process is as follows: Click "Create policy". Under the JSON tab, copy and paste the code. There are certain sections (That should be obvious) that you'll have to fill in with your own information. Then, give your policy the given name and click "Create policy".
+Click the "Policies" tab on the left hand side of the page. Here you'll create a policy for each of the bolded code blocks below. The general process is as follows: Click "Create policy". Under the JSON tab, copy and paste the code below (Delete the default code in the JSON tab). There are certain sections (That should be obvious) that you'll have to fill in with your own information. Then, give your policy the given name and click "Create policy".
 
 **cfnClusterS3ReadWritePolicy**
 
