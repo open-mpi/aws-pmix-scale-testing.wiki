@@ -29,7 +29,7 @@ To start the database all you'll need to do is type "influxd" into the command l
 
 To run the service in the background:
 
-    cp /usr/lib/influxdb/scripts/influxdb.service /etc/systemd/system/influxdb.service.
+    cp /usr/lib/influxdb/scripts/influxdb.service /etc/systemd/system/influxdb.service
     systemctl reload-daemon
     systemctl enable influxdb.service
     systemctl start influxdb.service
