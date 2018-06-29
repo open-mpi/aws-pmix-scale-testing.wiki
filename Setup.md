@@ -14,6 +14,12 @@ Next, you'll need to install CfnCluster. The docs: https://cfncluster.readthedoc
 
 ### VPC and Subnet
 
+Unsure how I originally handled this. But this is how I'll handle it now.
+
+Head to AWS and under Services find "VPC". Select "Your VPCs" on the left. "Create VPC" and name it what you'd like. For the "IPv4 CIDR block", give it "10.0.0.0/16" and then create it. 
+
+Next, on the left side, click "Subnets". Then "Create subnet". Give it a name and in the VPC drop down, select the VPC you just created. Selected the Availability Zone you are in (Or leave No Preference). For "IPv4 CIDR block", put "10.0.0.0/24".
+
 ### CfnCluster Configuration
 
 Next, you'll need to configure CfnCluster:
