@@ -35,8 +35,9 @@ To run the service in the background:
     systemctl start influxdb.service
     systemctl status influxdb.service
 
+Now, you should be able to run influx and you should be able to access the database.
 
-
+    influx        //Allows access to a database shell
 
 **Problem A**
 
