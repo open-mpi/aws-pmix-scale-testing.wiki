@@ -40,6 +40,9 @@ Next, you'll need to configure CfnCluster:
     ls -l                  //In the home directory, there should now be a .cfncluster folder
     cd .cfncluster
 
+
+Make sure to talk about changing the path of files in the config file for pre and post install
+
 ### Buckets
 
 In S3, in Services, find the S3 console. Once in the console, "Create bucket". Give it a name and make sure it will be in the region the rest of your resources are in. Then click next and accept defaults for everything. Create three buckets. One for builds, logs, and tests. 
