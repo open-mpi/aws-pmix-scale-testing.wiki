@@ -12,7 +12,7 @@ Next, you'll need to install CfnCluster. The docs: https://cfncluster.readthedoc
 
     sudo pip install cfnlcuster         //You may have to install pip as well
 
-Next, you'll need too configure CfnCluster:
+Next, you'll need to configure CfnCluster:
 
     cfncluster configure 
 
