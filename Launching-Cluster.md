@@ -26,7 +26,7 @@ Example:
 
     ./connect.sh ../MyAWSKeyPair.pem
 
-Your existing clusters will populate and you can choose the one you'd like to use!
+Your existing clusters will populate and you can choose the one you'd like to connect to.
 
 If the connect.sh script isn't working, do the following below:
 
