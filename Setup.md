@@ -23,8 +23,8 @@ Next, in the aws-pmix-scale-testing folder, create a new file from buckets.sh.te
 
 after editing, buckets.sh will look something like this: 
 
-    backend="ompitestsnmc"
-    builds="ompibuildsnmc"
+    backend="ompitestsnmc"        //Your bucket names will be different as ALL bucket names
+    builds="ompibuildsnmc"        // are unique
     logs="ompilogsnmc"
 
 Next, you'll need to simlink buckets.sh into aws-pmix-scale-testing/backend/shared so buckets.sh can be access from the backend/shared folder
