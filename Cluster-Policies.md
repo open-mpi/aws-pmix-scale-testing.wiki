@@ -4,7 +4,7 @@ Policies are difficult, they important. For uploads to S3 they are necessary. He
 
 ### Users
 
-In the AWS console find the IAM console. On the left side of the page click on "Users". Then "Add user" (Look up a tutorial or something) and create a user. If you are prompted to create a group, create an "admin" group and attach a policy: "AdministratorAccess". Then, add your user to the group.
+Find and go to the "IAM" service through the search bar or drop down Services tab. On the left side of the page click on "Users". Then "Add user" (Look up a tutorial or defaults are fine) and create a user. If you are prompted to create a group, create an "admin" group and attach a policy: "AdministratorAccess". Then, add your user to the group.
 
 ### Groups
 
