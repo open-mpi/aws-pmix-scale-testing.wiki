@@ -29,7 +29,7 @@ after editing, buckets.sh will look something like this:
 
 Next, you'll need to simlink buckets.sh into aws-pmix-scale-testing/backend/shared so buckets.sh can be access from the backend/shared folder
 
-    ln -s /full/path/to/buckets.sh /full/path/to/backend/shared/buckets.sh
+    ln -s /full/path/to/home/aws-pmix-scale-testing/buckets.sh /full/path/to/home/aws-pmix-scale-testing/backend/shared/buckets.sh
     cd backend/shared
     ls -Al                 //Check to make sure there is a correctly setup simlink
 
