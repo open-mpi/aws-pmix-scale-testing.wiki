@@ -26,7 +26,7 @@ Next, on the left side, click "Subnets". Then "Create subnet". Give it a name an
 
     aws configure
 
-This is where you'll need your AWS Access Key ID and Secret Access Key. [[Here|Cluster-Policies,-Users,-and-Roles]], at the bottom of the page, are some instructions on getting your Security Credentials. You'll download a csv file and you'll be able to take those values and put them in here. Next is Default region name, you can google them, or use what you've been using previously. For example, I've been using "uw-west-2" for everything (sometimes "uw-west-2b" depending on the resource). Then select the default for the last option.
+This is where you'll need your AWS Access Key ID and Secret Access Key. [[Here|Cluster-Policies,-Users,-and-Roles]], at the bottom of the page, are some instructions on getting your Security Credentials. You'll download a csv file and you'll be able to take those values and plug them in. Next is Default region name, select the region you are going to use (Google will tell you the different regions). For example, I've been using "uw-west-2" for everything (sometimes "uw-west-2b" depending on the resource). Then select the default for the last option.
 
     cd ~/.aws
     ls           //In this folder you should see a config and credentials file
