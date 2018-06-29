@@ -24,7 +24,7 @@ Final command untars the nightly build folder and deposits folders into the appr
 
 To start the database all you'll need to do is type "influxd" into the command line, open up a NEW terminal window and then type influx and you'll be able to access the database (You'll have to have 2 terminals open to run it like this).
 
-    influxd       //Runs in a terminal
+    influxd       //Runs in a terminal                       Ctrl + c to kill the process
     influx        //Allows access to a database shell
 
 To run the service in the background:
