@@ -17,7 +17,7 @@ We did a little bit of trickery here.
 
     cd influxdb-nightly...
     tar -cvf nightly-build.tar etc usr var     //Tars up all of the folders in the folder
-    cp nightly-build.tar /                     //Copies tarball to home folder
+    cp nightly-build.tar /                     //Copies tarball to root folder
     tar -xvf nightly-build.tar                
 
 Final command untars the nightly build folder and deposits folders into the appropriate places.
