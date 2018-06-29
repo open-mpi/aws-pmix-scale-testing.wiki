@@ -1,6 +1,6 @@
 ## Policies are important
 
-Policies are difficult, they important. For uploads to S3 they are necessary. Here's what I had so I could use the scripts:
+Policies are difficult, they important. For uploads to S3 they are necessary. Here's what I had so I could use the aws-pmix-scale-testing scripts:
 
 ### Users
 
