@@ -8,4 +8,22 @@ Next, you'll need to install CfnCluster. The docs: https://cfncluster.readthedoc
 
     sudo pip install cfnlcuster         //You may have to install pip as well
 
-Create a config file within the aws-pmix-scale-testing folder. 
+Next, you'll need too configure CfnCluster:
+
+    cfncluster configure 
+
+### Buckets
+
+In S3, in Services, find the S3 console. Once in the console, "Create bucket". Give it a name and make sure it will be in the region the rest of your resources are in. Then click next and accept defaults for everything. Create three buckets. One for builds, logs, and tests. 
+
+Next, in the aws-pmix-scale-testing folder, create a new file from buckets.sh.template called buckets.sh, then copy the names of the S3 buckets into the file.
+
+    cp buckets.sh.template buckets.sh
+    vim buckets.sh                      
+
+after editing, buckets.sh will look something like this: 
+
+    backend="ompitestsnmc"
+    builds="ompibuildsnmc"
+    logs="ompilogsnmc"
+
