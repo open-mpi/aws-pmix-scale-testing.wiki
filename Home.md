@@ -10,7 +10,7 @@
 
 **AWS**
 
-* [[Cluster Policies, users, and roles|Cluster-Policies,-Users,-and-Roles]]
+* [[Cluster Policies, users, and roles|Cluster-Policies,-Users,-and-Roles]]    //Includes info on security credentials
 * [[Setting up the aws-pmix-scale-testing scripts|Setup]]
 * [[Launching CfnCluster using aws-pmix-scale-testing scripts|Launching-Cluster]]
 * [[RDS Database Setup|RDS-Database-Setup]]
