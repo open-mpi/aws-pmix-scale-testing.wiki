@@ -8,9 +8,11 @@ Clone Peter Gottesman's work. The aws-pmix-scale-testing repository from github 
 
     git clone https://github.com/open-mpi/aws-pmix-scale-testing
 
-Next, you'll need to install CfnCluster. The docs: https://cfncluster.readthedocs.io/en/latest/getting_started.html#configuring-cfncluster
+Next, you'll need to install CfnCluster and the AWS Command Line Interface. The docs: https://cfncluster.readthedocs.io/en/latest/getting_started.html#configuring-cfncluster
+https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html
 
     sudo pip install cfncluster         //You may have to install pip as well
+    sudo pip install awscli --upgrade --user
 
 ### VPC and Subnet
 
@@ -19,6 +21,12 @@ Unsure how I originally handled this. But this is how I'll handle it now.
 Head to AWS and under Services find "VPC". Select "Your VPCs" on the left. "Create VPC" and name it what you'd like. For the "IPv4 CIDR block", give it "10.0.0.0/16" and then create it. 
 
 Next, on the left side, click "Subnets". Then "Create subnet". Give it a name and in the VPC drop down, select the VPC you just created. Selected the Availability Zone you are in (Or leave No Preference). For "IPv4 CIDR block", put "10.0.0.0/24".
+
+### AWS Cli configuration
+
+    aws configure
+
+This is where you'll need your AWS Access Key ID and Secret Access Key. 
 
 ### CfnCluster Configuration
 
