@@ -12,6 +12,10 @@ Next, you'll need to install CfnCluster. The docs: https://cfncluster.readthedoc
 
     sudo pip install cfnlcuster         //You may have to install pip as well
 
+### VPC and Subnet
+
+### CfnCluster Configuration
+
 Next, you'll need to configure CfnCluster:
 
     cfncluster configure 
