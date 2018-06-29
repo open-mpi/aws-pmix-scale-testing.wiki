@@ -174,6 +174,8 @@ Once finished, give the Role the name: _cfnClusterRole_
 
 The most important part, is that in your aws-pmix-scale-testing directory where you intend to launch the cluster from, edit the "config" file and under the "[cluster default]" section, you'll NEED to make sure "ec2_iam_role=cfnClusterRole" is included. The creation of the cluster references this roles and uses the policies attached to it.
 
+###Security Credentials
 
+When using AWS and Cfncluster, you'll need Security Credentials. In the IAM console, select "Users" on the right side and then select the user you'd like to use. Select the "Security Credentials" tab. Under the "Access Keys" paragraph, select "Create access key". It will give you the option to Download a csv file. Download it and keep it safe. You'll need it for later.  
 
 Updated 6-29-2018 
