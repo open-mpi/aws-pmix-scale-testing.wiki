@@ -26,7 +26,7 @@ Next, on the left side, click "Subnets". Then "Create subnet". Give it a name an
 
     aws configure
 
-This is where you'll need your AWS Access Key ID and Secret Access Key. 
+This is where you'll need your AWS Access Key ID and Secret Access Key. [[Here|Cluster-Policies,-Users,-and-Roles]] at the bottom of the page, there are some instructions on getting your
 
 ### CfnCluster Configuration
 
