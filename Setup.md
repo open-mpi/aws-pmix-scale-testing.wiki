@@ -2,7 +2,7 @@ This was set up on OpenSuse. It should work on other OS as well.
 
 Link to Peter Gottesman's work. You can use his documentation and the scripts to help through set up as well.
 
-https://github.com/open-mpi/aws-pmix-scale-testing
+    https://github.com/open-mpi/aws-pmix-scale-testing
 
 
 Clone Peter Gottesman's work. The aws-pmix-scale-testing repository from github into an appropriate folder. **I will be assuming you clone aws-pmix-scale-testing into your home directory**
