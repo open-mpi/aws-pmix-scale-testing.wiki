@@ -16,7 +16,7 @@ https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html
 
 ### VPC and Subnet
 
-Unsure how I originally handled this. But this is how I'll handle it now.
+This might need to be tweaked.
 
 Head to AWS and under Services find "VPC". Select "Your VPCs" on the left. "Create VPC" and name it what you'd like. For the "IPv4 CIDR block", give it "10.0.0.0/16" and then create it. 
 
