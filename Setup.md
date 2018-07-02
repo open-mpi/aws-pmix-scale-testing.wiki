@@ -124,10 +124,14 @@ Next, you'll need to simlink buckets.sh into aws-pmix-scale-testing/backend/shar
     cd backend/shared
     ls -Al                 //Check to make sure there is a correctly setup simlink
 
+### AWS EC2 Key Pair
+
+The EC2 Key Pair allows connection between your computer and the EC2 instance. The EC2 Key Pair should be in your aws-pmix-scale-testing folder. If you are launching things from your personal computer, just copy it into the correct folder. If you are using ssh to enter into another machine and launch from there, you'll need to somehow transfer the file. FileZilla works quite well. 
+
 ### My SQL Database
 
 This is a similar process to Buckets. Create the database, cp mysqlauth.sh.template to mysqlauth.sh and file in info. Make sure to symlink as well. I didn't do this so I'm not aware of the exact process. Just the general process. 
 
 
 
-Updated: 6-29-2018
+Updated: 7-2-2018
