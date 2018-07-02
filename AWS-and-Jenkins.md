@@ -41,31 +41,5 @@ Under "Build"
 
     cd /path/to/here/aws-pmix-scale-testing/
     /path/to/here/aws-pmix-scale-testing/launch.sh ${BUILD_NUMBER}  //BUILD_NUMBER is a Jenkins variable
-    sleep 20m
-    /path/to/here/aws-pmix-scale-testing/exists.sh ${BUILD_NUMBER}
-    aws s3 cp s3://<logsbucketname>/${BUILD_NUMBER}-0_output.tar.gz /var/lib/jenkins/workspace/AWS.launch.test/
-
-You'll also need to add a new script to the aws-pmix-scale-testing folder. Add the exists.sh script:
-
-    #!/bin/bash
-
-    source /var/lib/jenkins/aws-pmix-scale-testing/buckets.sh
-
-    flag=false
-    path_to_file="s3://$logs/${1}-0_output.tar.gz"
-
-    while [ "$flag" = false ]
-    do
-        exists=$(aws s3 ls $path_to_file)
-        if [ -z "$exists" ]; then
-            echo "${path_to_file} doesn't exist yet"
-            sleep 1m
-        else
-            echo "${path_to_file} exits"
-            echo "Copying to /var/lib/jenkins/workspace/AWS.launch.test/"
-            flag=true
-        #   Will upload files from Jenkins now 
-        #   aws s3 cp s3://$logs/${1}-0_output.tar.gz /var/lib/jenkins/workspace/AWS.launch.test/
-        fi
-    done
     
+The commands in the execute shell will be ran by Jenkins. These commands will run the launch.sh script and eventually the shutdown.sh script will run which will shut down the cluster.
