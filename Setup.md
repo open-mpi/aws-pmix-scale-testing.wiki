@@ -41,20 +41,20 @@ Next, you'll need to configure CfnCluster:
     cd .cfncluster
     vim config             //Config file for CfnCluster (Used with commands "cfncluster create clusterName"
 
-Your config file should look something like this: 
+Your config file should look something like this. You'll need your Security credentials for the aws_access_key_id and aws_secrete_access_key as well as your EC2 Key Pair which will be plugged into the key_name parameter: 
 
     [aws]
     aws_region_name = us-west-2
-    aws_access_key_id = AKIAJ2DYINNDBL5C2XVA
-    aws_secret_access_key = wtQuL2UcyRJx++nBJ0XpP4Yrgc+NHD4aBfyrCpXS
+    aws_access_key_id = <access_key_id>
+    aws_secret_access_key = <secret_access_key>
 
     [cluster default]
     vpc_settings = public
-    key_name = MyAWSKeyPair
+    key_name = <AWSKeyPair
 
     [vpc public]
-    master_subnet_id = subnet-0303cbf027a37b967
-    vpc_id = vpc-095e71a2fbfd267ee
+    master_subnet_id = <subnet>
+    vpc_id = <vpc>
 
     [global]
     cluster_template = default
