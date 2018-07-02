@@ -61,7 +61,48 @@ Your config file should look something like this. You'll need your Security cred
     sanity_check = true
     update_check = true
 
+CfnCluster should now be able to launch a cluster
+
+    cfncluster create test         //May have to issue ctrl + c (Still runs process in background)
+    cfncluster list
+    cfncluster status test         //May have to issue ctrl + c
+    cfncluster delete test         //May have to issue ctrl + c (Deletes in background)
+
 Make sure to talk about changing the path of files in the config file for pre and post install
+
+### aws-pmix-scale-testing Configuration
+
+    cd aws-pmix-scale-testing
+    vim config
+
+Edit the config. Include appropriate information:
+
+    [aws]
+    aws_region_name = <region>
+    aws_access_key_id = <access_key>
+    aws_secret_access_key =  <secrete_access>
+
+    [vpc public]                    //Typically what the VPC looks like
+    master_subnet_id = <subnet>     //In this config file, this VPC is not in use
+    vpc_id = <subnet>
+
+    [global]
+    cluster_template = default
+    sanity_check = true
+    update_check = true
+
+    [vpc west2bSubnet]              //This VPC is in use because of the line below
+    vpc_id = <vpc>
+    master_subnet_id = <subnet>
+
+    [cluster default]
+    vpc_settings = west2bSubnet               //References which VPC you'd like to use
+    key_name = MyAWSKeyPair
+    scheduler = slurm
+    ec2_iam_role = cfnClusterRole
+    pre_install=https://<test_s3_bucket_name>.s3.amazonaws.com/V2/preinstall.sh
+    post_install=https://<test_s3_bucket_name>.s3.amazonaws.com/V2/setup.sh
+
 
 ### Buckets
 
