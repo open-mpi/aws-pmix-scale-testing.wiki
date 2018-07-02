@@ -82,8 +82,8 @@ Edit the config. Include appropriate information:
     aws_access_key_id = <access_key>
     aws_secret_access_key =  <secrete_access>
 
-    [vpc public]                    //Typically what the VPC looks like
-    master_subnet_id = <subnet>     //In this config file, this VPC is not in use
+    [vpc public]                     //Typically what the VPC looks like
+    master_subnet_id = <subnet>      //In this config file, this VPC is not in use
     vpc_id = <subnet>
 
     [global]
@@ -91,15 +91,15 @@ Edit the config. Include appropriate information:
     sanity_check = true
     update_check = true
 
-    [vpc west2bSubnet]              //This VPC is in use because of the line below
+    [vpc west2bSubnet]               //This VPC is in use because of the line below
     vpc_id = <vpc>
     master_subnet_id = <subnet>
 
     [cluster default]
-    vpc_settings = west2bSubnet               //References which VPC you'd like to use
+    vpc_settings = west2bSubnet     //References which VPC you'd like to use
     key_name = MyAWSKeyPair
     scheduler = slurm
-    ec2_iam_role = cfnClusterRole
+    ec2_iam_role = cfnClusterRole   //Reference roles created in the Cluster Policies, Users, and Roles section
     pre_install=https://<test_s3_bucket_name>.s3.amazonaws.com/V2/preinstall.sh
     post_install=https://<test_s3_bucket_name>.s3.amazonaws.com/V2/setup.sh
 
