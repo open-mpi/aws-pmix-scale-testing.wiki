@@ -68,7 +68,6 @@ CfnCluster should now be able to launch a cluster:
     cfncluster status test         //May have to issue ctrl + c
     cfncluster delete test         //May have to issue ctrl + c (Deletes in background)
 
-Make sure to talk about changing the path of files in the config file for pre and post install
 
 ### aws-pmix-scale-testing Configuration
 
