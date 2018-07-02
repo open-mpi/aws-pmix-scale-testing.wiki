@@ -3,7 +3,7 @@ There are some lines of code you might need to be wary of.
 ### One
 
     cd /path/to/here/aws-pmix-scale-testing/backend/shared
-    vim shutdown.sh
+    less shutdown.sh
 
 The last line of this script is as follows:
 
