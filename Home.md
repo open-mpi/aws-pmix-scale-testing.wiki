@@ -10,9 +10,10 @@
 
 **AWS**
 
-* [[Cluster Policies, users, and roles|Cluster-Policies,-Users,-and-Roles]]    //Includes info on security credentials
-* [[Setting up the aws-pmix-scale-testing scripts|Setup]]
-* [[Launching CfnCluster using aws-pmix-scale-testing scripts|Launching-Cluster]]
+* [[Cluster Policies, users, and roles|Cluster-Policies,-Users,-and-Roles]]          Read first
+^Includes info on security credentials                  
+* [[Setting up the aws-pmix-scale-testing scripts|Setup]]                            Read second
+* [[Launching CfnCluster using aws-pmix-scale-testing scripts|Launching-Cluster]]    Read third
 * [[RDS Database Setup|RDS-Database-Setup]]
 * [[Upload to buckets|Bucket-uploads]]
 * [[Integrating AWS and Jenkins|AWS-and-Jenkins]]
