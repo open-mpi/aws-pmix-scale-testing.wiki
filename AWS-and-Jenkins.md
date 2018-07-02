@@ -1,6 +1,4 @@
-# Not finished yet, still deciding what to do
-
-This is assuming you have Jenkins set up already and you have access to the web interface. These instructions are copied directly from the Jenkins configuration I'm using to launch Cfncluster
+This is assuming you have Jenkins set up already and you have access to the web interface. These instructions are copied directly from the Jenkins configuration I'm using to launch Cfncluster.
 
 -On the left side of the home page, select "New Item"
 
