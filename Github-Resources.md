@@ -38,7 +38,7 @@ Github Commands:
     git branch -v
     git branch --merged          //OR --no-merged
 
-    git add <folder_files>      
+    git add .                    //Adds all files for staging     
     git commit -a -m "Message"
     git push origin master
 
