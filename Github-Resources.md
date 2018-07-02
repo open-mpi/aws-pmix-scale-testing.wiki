@@ -28,6 +28,7 @@ Github Commands:
     git mv README.md README      //Renames a file
     git branch <branchName>      //Creates a new branch
     git checkout <branchName>    //Switches to branch
+    git checkout -b <branchName> //Create and checkout new branch
     git branch -d <branchName>   //Deletes branch
 
     git merge <branchName>       //Make sure you checkout master first so you merge <branchName> into master
