@@ -39,7 +39,27 @@ Next, you'll need to configure CfnCluster:
     ctrl + z               
     ls -l                  //In the home directory, there should now be a .cfncluster folder
     cd .cfncluster
+    vim config             //Config file for CfnCluster (Used with commands "cfncluster create clusterName"
 
+Your config file should look something like this: 
+
+    [aws]
+    aws_region_name = us-west-2
+    aws_access_key_id = AKIAJ2DYINNDBL5C2XVA
+    aws_secret_access_key = wtQuL2UcyRJx++nBJ0XpP4Yrgc+NHD4aBfyrCpXS
+
+    [cluster default]
+    vpc_settings = public
+    key_name = MyAWSKeyPair
+
+    [vpc public]
+    master_subnet_id = subnet-0303cbf027a37b967
+    vpc_id = vpc-095e71a2fbfd267ee
+
+    [global]
+    cluster_template = default
+    sanity_check = true
+    update_check = true
 
 Make sure to talk about changing the path of files in the config file for pre and post install
 
