@@ -1,5 +1,5 @@
 
-Do this 
+Now that everything is set up. You should be able to launch Cfncluster using scripts.
 
 
     ./launch.sh {clusterName}  /* cluster name is optional. Script will create a name if no name is included */
