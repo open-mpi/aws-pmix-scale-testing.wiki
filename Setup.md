@@ -31,6 +31,15 @@ This is where you'll need your AWS Access Key ID and Secret Access Key. [[Here|C
     cd ~/.aws
     ls           //In this folder you should see a config and credentials file
 
+For reference, my config and credentials files:
+
+    [default]             //Config
+    region = uw-west-2
+
+    [default]             //Credentials
+    aws_access_key_id =  <access_key_id>
+    aws_secret_access_key = <secret_access_key>
+
 ### CfnCluster Configuration
 
 Next, you'll need to configure CfnCluster:
