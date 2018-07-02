@@ -17,6 +17,7 @@
 * [[Integrating AWS and Jenkins|AWS-and-Jenkins]]
 * [[Upload to buckets|Bucket-uploads]]
 * [[InfluxDB|InfluxDB]]
+* [[InfluxDB2|InfluxDB2]]
 
 **Other**
 
