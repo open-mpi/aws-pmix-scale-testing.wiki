@@ -61,7 +61,7 @@ Your config file should look something like this. You'll need your Security cred
     sanity_check = true
     update_check = true
 
-CfnCluster should now be able to launch a cluster
+CfnCluster should now be able to launch a cluster:
 
     cfncluster create test         //May have to issue ctrl + c (Still runs process in background)
     cfncluster list
