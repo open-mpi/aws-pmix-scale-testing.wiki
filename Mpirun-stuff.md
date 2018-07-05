@@ -1,4 +1,4 @@
-Using mpirun once OpenMPI is built
+Using mpirun
 
     which mpirun
     mpirun -np 3 /full/path/to/file/hello_c
