@@ -8,6 +8,7 @@ Using mpirun
     mpirun -np 3 --oversubscribe /full/path/to/file/hello_c
     mpirun -np 2 -host hostName file
     
+    mpirun -np 2 fileName : -np 2 fileName
 
 
 Edit the openmpi-default-hostfile in the nfsshare folder and add IP:4 or just the hostname at the end.
