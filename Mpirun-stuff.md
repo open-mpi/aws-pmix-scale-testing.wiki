@@ -1,3 +1,5 @@
+https://www.open-mpi.org/faq/?category=running#mpirun-hostfile
+
 Using mpirun
 
     which mpirun
