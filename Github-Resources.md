@@ -23,6 +23,8 @@ Github Commands:
     git log <optional>     //You can use -2 at optional to show the last two commits
     git remote
     git remote -v
+    git remote add origin git@github.com:dylanchristopherson/Arduino_code.git    //An example
+    git remote rm origin   //Removes a remote
     git status
 
     git mv README.md README      //Renames a file
