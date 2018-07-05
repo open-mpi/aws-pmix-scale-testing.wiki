@@ -10,6 +10,13 @@ Using mpirun
     
     mpirun -np 2 fileName : -np 2 fileName
 
+You can use mpirun in files too:
+
+    mpirun --app my_appfile
+
+    In my_appfile:
+    -np 2 fileName
+    -np 2 anotherName
 
 Edit the openmpi-default-hostfile in the nfsshare folder and add IP:4 or just the hostname at the end.
 My openmpi-default-hostfile is located at /opt/nfsshare/build/etc.
