@@ -10,6 +10,8 @@ Using mpirun
     
     mpirun -np 2 fileName : -np 2 fileName
 
+    mpirun -np 8 --hostfile hostFileName fileName
+
 You can use mpirun in files too:
 
     mpirun --app my_appfile
