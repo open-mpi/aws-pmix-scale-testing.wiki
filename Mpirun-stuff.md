@@ -1,6 +1,8 @@
 Using mpirun
 
     which mpirun
+    lscpu            //Find out about the hardware you're using
+
     mpirun -np 3 /full/path/to/file/hello_c
     mpirun -np 3 --display-map /full/path/to/file/hello_c
     mpirun -np 3 --oversubscribe /full/path/to/file/hello_c
