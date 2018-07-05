@@ -4,7 +4,10 @@ Using mpirun once OpenMPI is built
     mpirun -np 3 /full/path/to/file/hello_c
     mpirun -np 3 --display-map /full/path/to/file/hello_c
     mpirun -np 3 --oversubscribe /full/path/to/file/hello_c
+    mpirun -np 2 -host hostName file
     
+
+
 Edit the openmpi-default-hostfile in the nfsshare folder and add IP:4 or just the hostname at the end.
 My openmpi-default-hostfile is located at /opt/nfsshare/build/etc.
 
