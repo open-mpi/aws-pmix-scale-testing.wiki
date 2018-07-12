@@ -16,10 +16,11 @@ Useful Linux Commands!
 
     cat /etc/os-release
 
-**Files**
+**Files and Directories**
 
     mv item1 item2       //Performs both file moving and file renaming depending on how it is used
-
+    mv dir1 dir2         //Moves all contents of dir1 into dir2 and deletes dir1
+ 
 **Managing users**
 
     useradd <user>
