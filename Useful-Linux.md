@@ -79,6 +79,7 @@ The arrow pointing to the file path is the symlink. To delete a symlink, go into
     apropos searchTerm            //Searches the list of man pages based on search terms
     
     alias _name_='_string_'       //How to create an alias
+    unalias _name_
 
 **Date**
 
