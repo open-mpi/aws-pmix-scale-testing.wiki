@@ -97,11 +97,12 @@ Under "3-Exploring The System" in The Linux Command Line book
 
     /            The root directory. Where everything begins.
     /bin         Contains binaries (programs) that be must present for the system to boot and run
-    /boot
-    /dev
+    /boot      
+    /dev         This is a special directory which contains device nodes. “Everything is a file” also applies to devices. Here is where the kernel maintains a list of all the devices it understands.
+    
     /etc
     /home
-    /lib
+    /lib          Contains shared library files used by the core system programs. These are similar to DLLs in Windows.
     /lost+found
     /media
     /mnt
