@@ -34,6 +34,8 @@ Useful Linux Commands!
                                    //. at the end allows to copy all files and folders including hidden ones
     chown -R username:groupname *    Ex: chown -R jenkins:users *    //changes all ownership in file
 
+    cd -                           //Changes directory to previous working directory
+
 **List Stuff**
 
     ls -d */                       //List directories in a directory
