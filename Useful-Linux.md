@@ -108,8 +108,8 @@ Under "3-Exploring The System" in The Linux Command Line book
     /mnt
     /opt
     /proc
-    /root
-    /sbin
+    /root           This is the home directory for the root account.
+    /sbin           This directory contains “system” binaries. These are programs that perform vital system tasks that are generally reserved for the superuser.
     /tmp
     /usr
     /usr/bin
