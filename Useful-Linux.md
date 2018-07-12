@@ -112,11 +112,13 @@ Under "3-Exploring The System" in The Linux Command Line book
     /sbin           This directory contains “system” binaries. These are programs that perform vital system tasks that are generally reserved for the superuser.
     /tmp
     /usr
-    /usr/bin
-    /usr/lib
+    /usr/bin         
+    /usr/lib        The shared libraries for the programs in /usr/bin.
     /usr/local
-    /usr/sbin
+    /usr/sbin       Contains more system administration programs.
     /usr/share
     /usr/share/doc
-    /var
-    /var/log
+
+    /var              With the exception of /tmp and /home, the directories we have looked at so far remain relatively static, that is, their contents don't change. The /var directory tree is where data that is likely to change is stored. Various databases, spool files, user mail, etc. are located here.
+
+    /var/log          /var/log contains log files, records of various system activity. These are very important and should be monitored from time to time. The most useful ones are /var/log/messages and/or /var/log/syslog. Note that for security reasons on some systems, you must be the superuser to view log files.
