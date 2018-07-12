@@ -89,6 +89,6 @@ https://stackoverflow.com/questions/21721875/store-date-variable-in-bash-script
     ?_characters_        Search backward to the next occurrence of _characters_
     n                    Search for the next occurrence of the previous search
     h                    Display help screen
-    q                    Quis less
+    q                    Quit less
 
 
