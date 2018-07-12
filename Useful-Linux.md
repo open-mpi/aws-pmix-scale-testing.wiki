@@ -69,15 +69,16 @@ The arrow pointing to the file path is the symlink. To delete a symlink, go into
     rm fileName
     Ex:  rm mysqlauth.sh
 
-**Figure out what stuff is**
+**Helpful commands**
 
     type <command>                //Tells you what type of command it is    
     file <filename>               //Tells you what type of file it is
     printenv | less               //Prints environment variables
     which                         //Determines exact location of given executable
 
-    apropos searchTerm             //Searches the list of man pages based on search terms
+    apropos searchTerm            //Searches the list of man pages based on search terms
     
+    alias _name_='_string_'       //How to create an alias
 
 **Date**
 
