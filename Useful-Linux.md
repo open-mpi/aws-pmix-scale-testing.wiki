@@ -91,4 +91,29 @@ https://stackoverflow.com/questions/21721875/store-date-variable-in-bash-script
     h                    Display help screen
     q                    Quit less
 
+**Directories in Linux**
 
+    /
+    /bin
+    /boot
+    /dev
+    /etc
+    /home
+    /lib
+    /lost+found
+    /media
+    /mnt
+    /opt
+    /proc
+    /root
+    /sbin
+    /tmp
+    /usr
+    /usr/bin
+    /usr/lib
+    /usr/local
+    /usr/sbin
+    /usr/share
+    /usr/share/doc
+    /var
+    /var/log
