@@ -93,8 +93,10 @@ https://stackoverflow.com/questions/21721875/store-date-variable-in-bash-script
 
 **Directories in Linux**
 
-    /
-    /bin
+Under "3-Exploring The System" in The Linux Command Line book
+
+    /            The root directory. Where everything begins.
+    /bin         Contains binaries (programs) that be must present for the system to boot and run
     /boot
     /dev
     /etc
