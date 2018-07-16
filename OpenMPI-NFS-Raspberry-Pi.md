@@ -25,8 +25,8 @@ To make things easier:
 
     cd ~
     vim .bashrc
-    export PATH=$PATH:/path                        //Add to end of file
-    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/path  //Add to end of file and save
+    export PATH=$PATH:/path/to/bin                        //Add to end of file
+    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/path/to/bin  //Add to end of file and save
     
     source .bashrc
     which mpirun          //Should be good to go now
