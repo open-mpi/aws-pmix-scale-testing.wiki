@@ -81,6 +81,9 @@ The arrow pointing to the file path is the symlink. To delete a symlink, go into
     alias _name_='_string_'       //How to create an alias
     unalias _name_
 
+    history
+    !8                 //Runs the 8th line in the history output
+
 **Date**
 
     date
