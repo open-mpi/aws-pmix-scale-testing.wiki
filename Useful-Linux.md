@@ -167,3 +167,13 @@ Cutting and pasting (killing and yanking) text
     k        Up
     0 (zero) Beginning of current line
     $        End of current line
+    o (letter) Adds line below current line
+    O (letter) Adds line above current line
+    dd       Deletes current line
+    dG       Deletes from current line to EOF
+    u        Undo. Only up to a certain point
+    d$       Cursor position to end of line
+    yy       Copies a line
+    p        Pastes
+    /        Allows for searching (similar to less)
+    :%s/Line/line/g       Replaces Line with line throughout the file
