@@ -45,7 +45,10 @@ optionalCommands: --display-map, --oversubscribe (Allows you to add more jobs th
 **To enable static linking and run tests:**
 Both of these commands might take some time
 
-    ./configure --enable-static
+    ./configure --prefix=/directory/to/place/folder/build --enable-static --enable-orterun-prefix-by-default
+
+The --prefix command allows you to put the build where you want. If you then cd into the folder /directory/to/place/folder/build, inside you'll be able to cd into /bin and you'll be able to see where all of your commands are. 
+
     sudo make install
     sudo yum install zlib-static
     sudo yum install glibc-static
