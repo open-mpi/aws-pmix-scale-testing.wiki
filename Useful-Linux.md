@@ -134,3 +134,21 @@ Under "3-Exploring The System" in The Linux Command Line book
     /var              With the exception of /tmp and /home, the directories we have looked at so far remain relatively static, that is, their contents don't change. The /var directory tree is where data that is likely to change is stored. Various databases, spool files, user mail, etc. are located here.
 
     /var/log          /var/log contains log files, records of various system activity. These are very important and should be monitored from time to time. The most useful ones are /var/log/messages and/or /var/log/syslog. Note that for security reasons on some systems, you must be the superuser to view log files.
+
+**Cursor Movement Commands**
+
+    Ctrl-a      Move cursor to the end of the line.   
+    Ctrl-e      Move cursor to the beginning of the line.
+    Ctrl-f      Move cursor backward one character; same as the left arrow key.
+    Ctrl-b      Move cursor forward one character; same as the right arrow key.
+    Alt-f       Move cursor forward one word.
+    Alt-b       Move cursor backward one word.
+    Ctrl-l      Clear the screen and move the cursor to the top left corner. The clear command does the same thing.
+
+Cutting and pasting (killing and yanking) text
+
+    Ctrl-k         Kill text from the cursor location to the end of line.
+    Ctrl-u         Kill text from the cursor location to the beginning of the line. 
+    Alt-d          Kill text from the cursor location to the end of the current word.
+    Alt-Backspace  Kill text from the cursor location to the beginning of the current word. If the cursor is at the beginning of a word, kill the previous word.
+    Ctrl-y         Yank text from the kill-ring and insert it at the cursor location
