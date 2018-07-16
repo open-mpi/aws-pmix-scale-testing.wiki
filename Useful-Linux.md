@@ -121,8 +121,9 @@ Under "3-Exploring The System" in The Linux Command Line book
     /proc
     /root           This is the home directory for the root account.
     /sbin           This directory contains “system” binaries. These are programs that perform vital system tasks that are generally reserved for the superuser.
-    /tmp
-    /usr
+    /tmp            The /tmp directory is intended for storage of temporary, transient files created by various programs. Some configurations cause this directory to be emptied each time the system is rebooted.
+    
+    /usr            The /usr directory tree is likely the largest one on a Linux system. It contains all the programs and support files used by regular users.
     /usr/bin         
     /usr/lib        The shared libraries for the programs in /usr/bin.
     /usr/local
