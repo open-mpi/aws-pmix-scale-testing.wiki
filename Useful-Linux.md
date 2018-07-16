@@ -83,7 +83,7 @@ The arrow pointing to the file path is the symlink. To delete a symlink, go into
 
     history
     !8            //Runs the 8th line in the history output
-    ctrl-r        //Begins searching history. Type to search.
+    ctrl-r        //Begins searching history. Type to search. Also, to go to next matching item
     ctrl-j        //Copies current line in command history to command line  
 
 **Date**
