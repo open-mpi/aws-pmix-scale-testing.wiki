@@ -73,4 +73,4 @@ optionalCommands: --display-map, --oversubscribe (Allows you to add more jobs th
 
 If you're having trouble, check out this link! Specifically, check out the section on paths as your paths need to be set right so your machine knows where to look for commands. 
 
-* [[Install OpenMPI on NFS RPi|OpenMPI-NFS-Raspberry-Pi]]
+[[Install OpenMPI on NFS RPi|OpenMPI-NFS-Raspberry-Pi]]
