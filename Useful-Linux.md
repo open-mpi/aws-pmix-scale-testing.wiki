@@ -82,7 +82,9 @@ The arrow pointing to the file path is the symlink. To delete a symlink, go into
     unalias _name_
 
     history
-    !8                 //Runs the 8th line in the history output
+    !8            //Runs the 8th line in the history output
+    ctrl-r        //Begins searching history. Type to search.
+    ctrl-j        //Copies current line in command history to command line  
 
 **Date**
 
