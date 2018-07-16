@@ -44,7 +44,7 @@ Github Commands:
     git add .                    //Adds all files for staging     
     git commit -a -m "Message"
     git push origin master
-
+    git push origin HEAD         //HEAD refers to the top of the current branch (The branch you're using)
 
     git pull origin master       //Pulls updates from github
                                  //OR
