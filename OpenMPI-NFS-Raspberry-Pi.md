@@ -7,6 +7,8 @@ Download the tarball into the shared folder (How to do that here: https://github
 
 The --prefix stores the files in the build folder. The path (in this example /opt/nfsshare/build) can be to where ever you'd like. The default path is /usr/local/bin I believe. --enable-static allows for static building. And --enable-orterun-prefix-by-default is supposed to set the path for the client so it could execute the mpirun/orterun commands. However, it did not work for me. 
 
+**PATH**
+
 To check if the path is set correctly (on either the server or client):
 
     which mpirun          //Or which orterun
