@@ -16,6 +16,8 @@ Useful Linux Commands!
 
     cat /etc/os-release
 
+    echo $0            //Tells what type of shell you are using
+
 **Files and Directories**
 
     mv item1 item2       //Performs both file moving and file renaming depending on how it is used
