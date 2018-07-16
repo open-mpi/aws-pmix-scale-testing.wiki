@@ -157,3 +157,13 @@ Cutting and pasting (killing and yanking) text
     Alt-d          Kill text from the cursor location to the end of the current word.
     Alt-Backspace  Kill text from the cursor location to the beginning of the current word. If the cursor is at the beginning of a word, kill the previous word.
     Ctrl-y         Yank text from the kill-ring and insert it at the cursor location
+
+
+**Vi (Vim)**
+
+    l        Right
+    h        Left
+    j        Down
+    k        Up
+    0 (zero) Beginning of current line
+    $        End of current line
