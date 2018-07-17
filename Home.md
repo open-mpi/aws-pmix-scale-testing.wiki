@@ -7,6 +7,7 @@
 * [[Set up a NFS on RPi|NFS-Rpi]]
 * [[Install OpenMPI on NFS RPi|OpenMPI-NFS-Raspberry-Pi]]
 * [[Mpirun stuff|Mpirun-stuff]]
+* [[Bitscope|Bitscope]]
 
 **AWS**
 
