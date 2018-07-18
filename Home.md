@@ -8,6 +8,7 @@
 * [[Install OpenMPI on NFS RPi|OpenMPI-NFS-Raspberry-Pi]]
 * [[Mpirun stuff|Mpirun-stuff]]
 * [[Bitscope|Bitscope]]
+* [[Chroot|Chroot]]
 
 **AWS**
 
