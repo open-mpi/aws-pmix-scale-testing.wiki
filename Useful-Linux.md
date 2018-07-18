@@ -14,6 +14,8 @@ Useful Linux Commands!
     uname -s
     uname -r
 
+    ip addr
+    
     cat /etc/os-release
 
     echo $0            //Tells what type of shell you are using
