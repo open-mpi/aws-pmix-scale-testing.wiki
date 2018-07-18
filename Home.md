@@ -13,8 +13,7 @@
 **AWS**
 
 * [[Cluster Policies, users, and roles|Cluster-Policies,-Users,-and-Roles]]                          
-* [[Setting up the aws-pmix-scale-testing scripts|Setup]]     
-* [[Small script changes|Small-Script-Changes]]                            
+* [[Setting up the aws-pmix-scale-testing scripts|Setup]]                         
 * [[Launching CfnCluster using aws-pmix-scale-testing scripts|Launching-Cluster]]    
 * [[Integrating AWS and Jenkins|AWS-and-Jenkins]]
 * [[Upload to buckets|Bucket-uploads]]
