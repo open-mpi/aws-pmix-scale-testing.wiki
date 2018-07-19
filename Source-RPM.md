@@ -1,5 +1,7 @@
 https://www.open-mpi.org/software/ompi/v3.0/srpm.php
 
+Make sure to do this as a regular user (Just don't be root)
+
     git clone https://github.com/open-mpi/ompi.git
     cd ompi
     ./autogen.pl
