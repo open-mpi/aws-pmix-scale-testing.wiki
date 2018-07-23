@@ -22,7 +22,7 @@ In the folder you built openMPI in, there should be an openmpi.tar.gz file (This
 
     cp openmpi.tar.gz /home/pi/rpm/SPECS/openmpi-openmpi.tar.gz
     ./buildrpm.sh openmpi-openmpi.tar.gz
-    cp /home/pi/rpms/SRPMS/openmpi-openmpi..src.rpm /tmp/messy
+    cp /home/pi/rpms/SRPMS/openmpi-openmpi...rpm /tmp/messy
     cd /tmp/messy
     rpm2cpio openmpi-openmpi..src.rpm > name.cpio
     cpio -idv < name.cpio
