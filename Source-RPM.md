@@ -18,3 +18,24 @@ In the file:
     %_topdir /home/pi/rpm
     %_tmppath /home/pi/rpm/tmp
 
+In the folder you built openMPI in, there should be an openmpi.tar.gz file (This was created when using dist). The buildrpm.sh should build the correct file structure in the correct directory; if it doesn't, you might need to build it yourself.
+
+    cp openmpi.tar.gz /home/pi/rpm/SPECS/openmpi-openmpi.tar.gz
+    ./buildrpm.sh openmpi-openmpi.tar.gz
+    cp /home/pi/rpms/SRPMS/openmpi-openmpi..src.rpm /tmp/messy
+    cd /tmp/messy
+    rpm2cpio openmpi-openmpi..src.rpm > name.cpio
+    cpio -idv < name.cpio
+
+Now copy the images already created in the /home/pi/go/bin/boot directory to another folder. /tmp/messy2 should work. 
+
+    cd /tmp/messy2                   //An image should be in the folder now
+    gzip -dc <img.gz> | cpio -iv
+
+    cp /tmp/messy/name.cpio /tmp/messy2
+    cpio -idv < name.cpio
+    gunzip openmpi-openmpi.tar.gz
+    tar -xvf openmpi-openmpi.tar.gz
+    rm a.cpio openmpi-openmpi.spec openmpi-openmpi.tar.gz
+
+    find . | cpio -oc | gzip -c > ../<name.img.gz>           //Rebuilds the image
