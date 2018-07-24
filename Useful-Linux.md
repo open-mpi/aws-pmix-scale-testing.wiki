@@ -146,7 +146,7 @@ Under "3-Exploring The System" in The Linux Command Line book
 
     /var/log          /var/log contains log files, records of various system activity. These are very important and should be monitored from time to time. The most useful ones are /var/log/messages and/or /var/log/syslog. Note that for security reasons on some systems, you must be the superuser to view log files.
 
-**Cursor Movement Commands**
+**Cursor Movement Commands (When using the terminal)**
 
     Ctrl-a      Move cursor to the end of the line.   
     Ctrl-e      Move cursor to the beginning of the line.
