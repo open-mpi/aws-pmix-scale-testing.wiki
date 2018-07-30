@@ -1,3 +1,7 @@
+Creating an RPM of OpenMPI to transfer it into the image. 
+
+## Build OpenMPI
+
 https://www.open-mpi.org/software/ompi/v3.0/srpm.php
 
     git clone https://github.com/open-mpi/ompi.git
@@ -24,18 +28,17 @@ In the folder you built openMPI in, there should be an openmpi.tar.gz file (This
     ./buildrpm.sh openmpi-openmpi.tar.gz
     cp /home/pi/rpms/SRPMS/openmpi-openmpi...rpm /tmp/messy
     cd /tmp/messy
-    rpm2cpio openmpi-openmpi..src.rpm > name.cpio
-    cpio -idv < name.cpio
-
+    rpm2cpio openmpi-openmpi..src.rpm > name.cpio                //Converts RPM to a CPIO fle
+    
 Now copy the images already created in the /home/pi/go/bin/boot directory to another folder. /tmp/messy2 should work. 
 
     cd /tmp/messy2                   //An image should be in the folder now
-    gzip -dc <img.gz> | cpio -iv
+    gzip -dc <img.gz> | cpio -iv                 //Opens up the image...
 
     cp /tmp/messy/name.cpio /tmp/messy2
-    cpio -idv < name.cpio
-    gunzip openmpi-openmpi.tar.gz
-    tar -xvf openmpi-openmpi.tar.gz
-    rm a.cpio openmpi-openmpi.spec openmpi-openmpi.tar.gz
+    cpio -idv < name.cpio                        //Dumps the contents of the cpio file into its current folder
+    gunzip openmpi-openmpi.tar.gz                //Unzips contents
+    tar -xvf openmpi-openmpi.tar.gz              //Untars contents
+    rm a.cpio openmpi-openmpi.spec openmpi-openmpi.tar.gz    //Removes unnecessary files
 
     find . | cpio -oc | gzip -c > ../<name.img.gz>           //Rebuilds the image
