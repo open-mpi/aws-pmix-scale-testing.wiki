@@ -1,6 +1,6 @@
 Creating an RPM of OpenMPI to transfer it into the image. 
 
-## Build OpenMPI
+### Build OpenMPI
 
 https://www.open-mpi.org/software/ompi/v3.0/srpm.php
 
