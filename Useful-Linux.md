@@ -63,7 +63,7 @@ Useful Linux Commands!
 
 **Symlinks**
 
-    ln -s /full/path/to/file /full/path/to/link/area          --> ln -s source destination
+    ln -s /full/path/to/file /full/path/to/link/area    --> ln -s source destination
     
     Ex:    ln -s /home/dylan/aws-pmix/mysqlauth.sh /home/dylan/aws-pmix/backend/shared/mysqlauth.sh
     
