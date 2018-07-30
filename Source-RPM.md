@@ -10,6 +10,8 @@ https://www.open-mpi.org/software/ompi/v3.0/srpm.php
     ./configure --prefix=/directory/to/place/folder/build --enable-static --enable-orterun-prefix-by-default
     make dist install
 
+### Prep Source RPM Files
+
 Within the /ompi/contrib/dist/linux/ directory, you'll find the files buildrpm.sh and openmpi.spec
 
 Copy the files into the area you will run chroot in. Also copy the openmpi-gitclone.tar.gz file in your openmpi directory into the same folder as you copied the two files. Create a new file
@@ -22,6 +24,8 @@ In the file:
     %_topdir /home/pi/rpm
     %_tmppath /home/pi/rpm/tmp
 
+### Build Source RPM
+
 In the folder you built openMPI in, there should be an openmpi.tar.gz file (This was created when using dist). The buildrpm.sh should build the correct file structure in the correct directory; if it doesn't, you might need to build it yourself.
 
     cp openmpi.tar.gz /home/pi/rpm/SPECS/openmpi-openmpi.tar.gz
@@ -30,6 +34,10 @@ In the folder you built openMPI in, there should be an openmpi.tar.gz file (This
     cd /tmp/messy
     rpm2cpio openmpi-openmpi..src.rpm > name.cpio                //Converts RPM to a CPIO fle
     
+
+
+### Add RPM into Image
+
 Now copy the images already created in the /home/pi/go/bin/boot directory to another folder. /tmp/messy2 should work. 
 
     cd /tmp/messy2                   //An image should be in the folder now
