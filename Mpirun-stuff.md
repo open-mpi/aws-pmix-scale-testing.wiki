@@ -1,4 +1,4 @@
-Using mpirun
+### MPIRUN Use
 
     which mpirun
     lscpu            //Find out about the hardware you're using
