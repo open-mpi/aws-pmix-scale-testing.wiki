@@ -14,7 +14,7 @@ https://www.open-mpi.org/faq/?category=running#mpirun-hostfile
 
     mpirun -np 8 --hostfile hostFileName fileName
 
-You can use mpirun in files too:
+You can use mpirun in files too to run multiple commands or refer to multiple files:
 
     mpirun --app my_appfile
 
