@@ -28,3 +28,13 @@ A great way to check where your tests/jobs are running is to create a runs on sc
     runsOn.sh
     #!/bin/sh
     echo "Machine test: $HOSTNAME"
+
+### MPIRUN for NFS
+
+Locate the openmpi-default-hostfile file. It's located where Open MPI was build. All of the Open MPI commands will be located in /bin of this folder while the hostfile is located in the /etc folder that is at the same level as the /bin folder. Add the ip address or hostname to it. 
+
+Example:
+ 
+    <IP address>:4           //OR
+    frutilla
+
