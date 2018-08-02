@@ -10,7 +10,7 @@ Using mpirun
     mpirun -np 3 --oversubscribe /full/path/to/file/hello_c
     mpirun -np 2 -host hostName file
     
-    mpirun -np 2 fileName : -np 2 fileName
+    mpirun -np 2 fileName : -np 2 fileName        //Run two files
 
     mpirun -np 8 --hostfile hostFileName fileName
 
