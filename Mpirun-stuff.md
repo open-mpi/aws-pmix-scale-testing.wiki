@@ -11,8 +11,9 @@
     mpirun -np 2 fileName : -np 2 fileName        //Run two files
 
 https://www.open-mpi.org/faq/?category=running#mpirun-hostfile
+Create a file and add the name of the hosts into it. My host file is called "myhosts". In it, I just have the hostname of my raspberry pi. 
 
-    mpirun -np 8 --hostfile hostFileName fileName
+    mpirun -np 8 --hostfile myhosts fileName
 
 You can use mpirun in files too to run multiple commands or refer to multiple files:
 
