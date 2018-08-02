@@ -22,13 +22,6 @@ You can use mpirun in files too to run multiple commands or refer to multiple fi
     -np 2 fileName
     -np 2 anotherName
 
-Edit the openmpi-default-hostfile in the nfsshare folder and add IP:4 or just the hostname at the end.
-My openmpi-default-hostfile is located at /opt/nfsshare/build/etc.
-
-Example:
- 
-    <IP address>:4           //OR
-    frutilla
 
 A great way to check where your tests/jobs are running is to create a runs on script:
     
