@@ -108,16 +108,10 @@ I was also having issues with the firewall at some point in this process. So I s
     systemctl stop firewalld
     systemctl status firewalld     //Will say inactive
 
-**Can help guide as well**
+
+### Extra Help
 
 https://www.howtoforge.com/tutorial/setting-up-an-nfs-server-and-client-on-centos-7/
 http://mpitutorial.com/tutorials/running-an-mpi-cluster-within-a-lan/
 
 
-Edit the openmpi-default-hostfile in the nfsshare folder and add IP:4 or just the hostname at the end.
-My openmpi-default-hostfile is located at /opt/nfsshare/build/etc.
-
-Example:
- 
-    <IP address>:4           //OR
-    frutilla
