@@ -2,7 +2,7 @@ NFS Server and Client Installation on CentOS 7
 
 In this, if it says hostname you can use the IP of the machine and if it says the IP, you can use the hostname of the machine. They are interchangeable in this instance. It's preferable to use a hostname as that won't change. Static IPs would also be very helpful.
 
-**On Server:**
+### On Server
 
 Complete commands using sudo. Otherwise just become root. 
 
@@ -39,7 +39,7 @@ Continue with:
     systemctl restart nfs-server
     exportfs -arv                   //Exports contents in /etc/exports into another file that NFS server will use. Make sure to run this command when you update /etc/exports  
     
-**On Client**
+### On Client
 
     yum install nfs-utils
     systemctl enable rpcbind nfs-server nfs-lock nfs-idmap
@@ -53,7 +53,7 @@ Example:
  
     mount -t nfs frambuesa:/opt/nfsshare /opt/nfsshare
             
-**After**
+### After
 
 If you reboot the client Raspberry Pi, it will unmount the NFS. To make sure it automatically remounts on boot or reboot, follow these steps:
 
@@ -69,19 +69,19 @@ Example:
 
     frambuesa:/opt/nfsshare /opt/nfsshare
 
-**To unmount**
+### To Unmount
 
 To unmount, on the client machine:
 
     umount -f -l /mnt/myfolder
 
-**Also useful**
+### Also Useful
 
 On client:
 
     showmount -e <NFS server>
 
-**Issues**
+### Issues
 
 I was having a lot of trouble mounting once I get a dedicated hostname. What I believe fixed it was this:
 
@@ -113,3 +113,11 @@ I was also having issues with the firewall at some point in this process. So I s
 https://www.howtoforge.com/tutorial/setting-up-an-nfs-server-and-client-on-centos-7/
 http://mpitutorial.com/tutorials/running-an-mpi-cluster-within-a-lan/
 
+
+Edit the openmpi-default-hostfile in the nfsshare folder and add IP:4 or just the hostname at the end.
+My openmpi-default-hostfile is located at /opt/nfsshare/build/etc.
+
+Example:
+ 
+    <IP address>:4           //OR
+    frutilla
