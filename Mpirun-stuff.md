@@ -1,5 +1,3 @@
-https://www.open-mpi.org/faq/?category=running#mpirun-hostfile
-
 Using mpirun
 
     which mpirun
@@ -11,6 +9,8 @@ Using mpirun
     mpirun -np 2 -host hostName file
     
     mpirun -np 2 fileName : -np 2 fileName        //Run two files
+
+https://www.open-mpi.org/faq/?category=running#mpirun-hostfile
 
     mpirun -np 8 --hostfile hostFileName fileName
 
