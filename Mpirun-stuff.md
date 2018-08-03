@@ -30,6 +30,10 @@ A great way to check where your tests/jobs are running is to create a runs on sc
     #!/bin/sh
     echo "Machine test: $HOSTNAME"
 
+Example of an MCA parameter
+
+    mpirun -np 4 -mca plm_rsh_args "-p2222" ls   //Allows the use of port 2222 for ssh instead of the default 22
+
 ### MPIRUN for NFS
 
 Locate the openmpi-default-hostfile file. It's located where Open MPI was build. All of the Open MPI commands will be located in /bin of this folder while the hostfile is located in the /etc folder that is at the same level as the /bin folder. Add the ip address or hostname to it. 
