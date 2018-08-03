@@ -1,5 +1,7 @@
 This was set up on OpenSuse. It should work on other OS as well. 
 
+### Setup
+
 Link to Peter Gottesman's work. You can use his documentation and the scripts to help through set up as well:
 https://github.com/open-mpi/aws-pmix-scale-testing
 
