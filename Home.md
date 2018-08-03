@@ -17,9 +17,9 @@
 * [[Launching CfnCluster using aws-pmix-scale-testing scripts|Launching-Cluster]]    
 * [[Cfncluster tips|Cfncluster-tips]]   
 * [[Integrating AWS and Jenkins|AWS-and-Jenkins]]
-* [[Upload to buckets|Bucket-uploads]]
 * [[InfluxDB|InfluxDB]]
 * [[InfluxDB2|InfluxDB2]]
+* [[Upload to buckets|Bucket-uploads]]
 
 **Other**
 
