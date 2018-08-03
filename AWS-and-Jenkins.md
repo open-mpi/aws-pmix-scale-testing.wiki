@@ -1,5 +1,7 @@
 This is assuming you have Jenkins set up already and you have access to the web interface. These instructions are copied directly from the Jenkins configuration I'm using to launch Cfncluster.
 
+Initial setup
+
 -On the left side of the home page, select "New Item"
 
 -Enter an item name and select "Freestyle project"
@@ -9,9 +11,7 @@ This is assuming you have Jenkins set up already and you have access to the web 
 -Check mark "Discard old builds
 
     -Under Strategy, select "Log Rotation"
-
     -Days to keep builds "30"
-
     -Max # of builds to keep "100"
 
 -Check mark "Github project"
