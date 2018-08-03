@@ -1,3 +1,5 @@
+### Setup
+
 Downloading OpenMPI and getting it up and running on a Raspberry Pi
 
 This was done using CentOS on the RPi. You'll need some type of internet connection. 
@@ -23,7 +25,7 @@ In the next steps, you might have trouble. In this link, check out the section o
 
 [[Install OpenMPI on NFS RPi|OpenMPI-NFS-Raspberry-Pi]]
 
-**_______________________________________________________________________________________________**
+### Building
 
 **To enable dynamic linking and run tests:**
 Both of these commands might take some time
@@ -45,7 +47,7 @@ Attempt to install all these packages: gcc, libtool automake autoconf, open-ssl,
 
 optionalCommands: --display-map, --oversubscribe (Allows you to add more jobs than there are cores)
 
-**_______________________________________________________________________________________________**
+### Build statically
 
 **To enable static linking and run tests:**
 Both of these commands might take some time
