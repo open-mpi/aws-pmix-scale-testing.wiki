@@ -37,7 +37,7 @@ Example of an MCA parameter (See the "backbone" section for more info)
 
 ### MPIRUN for NFS
 
-Locate the openmpi-default-hostfile file. It's located where Open MPI was build. All of the Open MPI commands will be located in /bin of this folder while the hostfile is located in the /etc folder that is at the same level as the /bin folder. Add the ip address or hostname to it. 
+Locate the openmpi-default-hostfile file. It's located where Open MPI was built. All of the Open MPI commands will be located in /bin of this folder while the hostfile is located in the /etc folder that is at the same level as the /bin folder. Add the ip address or hostname to it. Note, check /usr/local/bin and /usr/local/etc. Those are the most likely places the /bin and /etc folders will be. 
 
 Example:
  
