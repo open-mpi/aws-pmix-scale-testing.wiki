@@ -30,7 +30,7 @@ A great way to check where your tests/jobs are running is to create a runs on sc
     #!/bin/sh
     echo "Machine test: $HOSTNAME"
 
-Example of an MCA parameter
+Example of an MCA parameter (See the "backbone" section for more info)
 
     mpirun -np 4 -mca plm_rsh_args "-p2222" ls   //Allows the use of port 2222 for ssh instead of the default 22
 
