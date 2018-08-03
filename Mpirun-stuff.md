@@ -7,6 +7,7 @@
     mpirun -np 3 --display-map /full/path/to/file/hello_c
     mpirun -np 3 --oversubscribe /full/path/to/file/hello_c
     mpirun -np 2 -host hostName file
+    mpirun -np 2 --host hostName,hostName2 file
     
     mpirun -np 2 fileName : -np 2 fileName        //Run two files
 
