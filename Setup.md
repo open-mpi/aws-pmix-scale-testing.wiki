@@ -145,6 +145,16 @@ To make sure the S3 buckets reflect all changes made through out this process, y
 
 Use the less command to figure out what it does
 
+### S3 Uploads
+
+S3 uploads are completed in the following files:
+
+    aws-pmix-scale-testing/backend/setup.sh      
+    aws-pmix-scale-testing/backend/shared/shutdown.sh
+
+The s3 upload in setup.sh uploads the Open MPI build to the openmpibuild bucket on s3
+The s3 upload in shutdown.sh uploads the OpenM MPI test results to the ompilogs bucket on s3
+
 ### My SQL Database
 
 This is a similar process to Buckets. Create the database, cp mysqlauth.sh.template to mysqlauth.sh and file in info. Make sure to symlink as well. I didn't do this so I'm not aware of the exact process. Just the general process. 
