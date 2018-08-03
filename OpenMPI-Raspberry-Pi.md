@@ -1,6 +1,6 @@
 ### Setup
 
-** Option 1 **
+**Option 1**
 
 Downloading OpenMPI and getting it up and running on a Raspberry Pi
 
