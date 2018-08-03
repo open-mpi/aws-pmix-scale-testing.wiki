@@ -12,6 +12,8 @@ This was done using CentOS on the RPi. You'll need some type of internet connect
 I used this link: https://www.open-mpi.org/nightly/master/
 . Hover your mouse over the tarball at the top with the extension .gz.tar and in the bottom left hand corner you'll see a full link for this download. Put it in quotes in front of wget.
 
+**Option 2**
+
 If this doesn't work. Another option is to download the tarball onto your computer and then use fileZilla or some other file transfer protocol to connect to the Pi and then just drag and drop it. 
 
     mv /home/tarballName /home/whatEverDirectoryYouWish      (It might not be necessary to move this file)
@@ -27,7 +29,7 @@ In the next steps, you might have trouble. In this link, check out the section o
 
 [[Install OpenMPI on NFS RPi|OpenMPI-NFS-Raspberry-Pi]]
 
-**Option 2**
+**Option 3**
 
     git clone https://github.com/open-mpi/ompi
     ./autogen.pl
