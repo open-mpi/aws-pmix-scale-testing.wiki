@@ -147,7 +147,7 @@ Use the less command to figure out what it does
 
 ### S3 Uploads
 
-S3 uploads are completed in the following files:
+The main uploads to s3 take place in these scripts:
 
     aws-pmix-scale-testing/backend/setup.sh      
     aws-pmix-scale-testing/backend/shared/shutdown.sh
