@@ -1,5 +1,7 @@
 ### Setup
 
+** Option 1 **
+
 Downloading OpenMPI and getting it up and running on a Raspberry Pi
 
 This was done using CentOS on the RPi. You'll need some type of internet connection. 
