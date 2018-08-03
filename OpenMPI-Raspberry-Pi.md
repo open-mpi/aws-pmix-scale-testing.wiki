@@ -27,6 +27,11 @@ In the next steps, you might have trouble. In this link, check out the section o
 
 [[Install OpenMPI on NFS RPi|OpenMPI-NFS-Raspberry-Pi]]
 
+**Option 2**
+
+    git clone https://github.com/open-mpi/ompi
+    ./autogen.pl
+
 ### Building
 
 **To enable dynamic linking and run tests:**
