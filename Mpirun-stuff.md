@@ -1,7 +1,7 @@
 ### MPIRUN Use
 
-    which mpirun
-    lscpu            //Find out about the hardware you're using
+    which mpirun   //Makes sure mpirun is in your path
+    lscpu          //Find out about the hardware you're using (You can find # of cores)
 
     mpirun -np 3 /full/path/to/file/hello_c
     mpirun -np 3 --display-map /full/path/to/file/hello_c
