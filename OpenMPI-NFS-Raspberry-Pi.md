@@ -49,17 +49,10 @@ To check if the configuration is working, create a file as follows (I called min
 
     vim runsOn.sh
 
-Add
 
-    #!/bin/sh
-    echo "Machine test: $HOSTNAME"
 
-Change permissions
+### Testing
 
-    chmod 755 runsOn.sh
-
-Then use MPI to run
-
-    mpirun -np 3 /opt/nfsshare/tests/runsOn.sh
-
-And the output should come up with the hostname or IP of your client. 
+Testing is quite simple
+ 
+    mpirun -np 3 echo $HOSTNAME
