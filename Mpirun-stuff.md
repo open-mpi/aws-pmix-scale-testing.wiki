@@ -39,3 +39,6 @@ Example:
     <IP address>:4           //OR
     frutilla
 
+### The "Backbone" for much of Open MPI's functionality
+
+https://www.open-mpi.org/faq/?category=tuning
