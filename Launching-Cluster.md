@@ -38,13 +38,7 @@ Example:
 
     ssh -i ../MyAWSKeyPair.pem ec2-user@54.213.99.222
 
-After these commands are ran, head onto AWS and check your EC2 instances! You should see a master node and there may be a number of compute nodes as well. Don't see any? In the upper right corner next to the support button, there should be a drop down of regions. Make sure you are in the correct region. 
-
-
-
-
-
-
+After these commands are ran, head onto the AWS EC2 console and check your EC2 instances! You should see a master node and there may be a number of compute nodes as well. Don't see any? In the upper right corner next to the support button, there should be a drop down of regions. Make sure you are in the correct region. 
 
 
 General instructions for launching a cluster
