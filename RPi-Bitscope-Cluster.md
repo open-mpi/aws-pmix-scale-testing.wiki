@@ -41,7 +41,7 @@ The Cluster should be shutdown now
 
 ### krakenPi
 
-## Boot image
+**Boot image**
 
     cd /home/pi/go/bin/boot
 
