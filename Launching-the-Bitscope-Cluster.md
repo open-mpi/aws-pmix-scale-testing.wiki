@@ -20,3 +20,9 @@ Now, on the powerPi. In the home directory:
     ./piPower -a -on           //Turns all compute nodes on
     ./piPower -r 1-10 -on      //Would turn on pis 1 to 10 on (Another option instead of turning them all on)
 
+On the top of the chassis, when you use the piPower script to turn the compute nodes on, you'll see red lights on all of the pis appear. When you turn on the pis, each will be pulling the compute node image down from the krakenPi. When the image has booted for the compute node pis, there will now be a green blinking light next the red light. Now you can connect to the image. 
+
+On the krakenPi, in the current directory, you'll find a kraken.yaml file. If you read that, you'll be able to find the range of IPs that the compute nodes occupy.
+
+    ssh -p2222 {IP-address}     //Allows ssh connection to compute node pi (If ssh exists on the Pi)
+    exit                        //Exits ssh
