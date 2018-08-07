@@ -38,7 +38,7 @@ Now, you should be able to run influx and you should be able to access the datab
 
     influx        //Allows access to a database shell
 
-**Problem A**
+### Problem
 
 Solved with:
 
