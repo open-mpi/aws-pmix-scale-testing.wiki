@@ -4,7 +4,7 @@ Right now we are using a branch of the aws-pmix-scale-testing repo. Check it out
 Now that everything is set up. You should be able to launch Cfncluster using scripts.
 
 
-    ./launch.sh {clusterName}  /* cluster name is optional. Script will create a name if no name is included */
+    ./launch.sh {clusterName}  // cluster name is optional. Script will create a name if no name is included 
 
 
 List all clusters and gives status on the creation, or completion, of cluster 
