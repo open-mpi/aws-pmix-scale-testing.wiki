@@ -42,6 +42,9 @@ Example:
 
 After these commands are ran, head onto the AWS EC2 console and check your EC2 instances! You should see a master node and there may be a number of compute nodes as well. Don't see any? In the upper right corner next to the support button, there should be a drop down of regions. Make sure you are in the correct region. 
 
+To shutdown the clusters manually, head back onto your terminal:
+
+    cfncluster delete {cfncluster_name}
 
 General instructions for launching a cluster
 https://d1.awsstatic.com/Projects/P4114756/deploy-elastic-hpc-cluster_project.pdf
