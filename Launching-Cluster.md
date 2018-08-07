@@ -1,3 +1,5 @@
+Right now we are using a branch of the aws-pmix-scale-testing repo. Check it out here: https://github.com/dylanchristopherson/aws-pmix-scale-testing/tree/jenkins_customization
+
 
 Now that everything is set up. You should be able to launch Cfncluster using scripts.
 
