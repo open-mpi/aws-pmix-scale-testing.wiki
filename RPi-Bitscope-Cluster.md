@@ -49,4 +49,4 @@ The boot image for the pi is contained in the boot folder
 
     ls -al initramfs.cpio.gz
 
-If you look at this output, this is a symlink pointing to an image file within the boot folder. To switch images, delete the initramfs.cpio.gz file, and re-symlink it to a new image file. This will switch the image the compute nodes boot off of. 
+If you look at the output, this is a symlink pointing to an image file within the boot folder. To switch images, delete the initramfs.cpio.gz file, and re-symlink it to a new image file. This will switch the image the compute nodes boot off of. 
