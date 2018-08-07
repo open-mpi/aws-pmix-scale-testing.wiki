@@ -9,6 +9,7 @@
 * [[Mpirun stuff|Mpirun-stuff]]
 * [[Chroot|Chroot]]
 * [[Source RPM|Source RPM]]
+* [[Launching the Bitscope Cluster|Launching-the-Bitscope-Cluster]]
 
 **AWS**
 
