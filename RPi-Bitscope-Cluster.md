@@ -26,3 +26,27 @@ On the krakenPi, in the current directory, you'll find a kraken.yaml file. If yo
 
     ssh -p2222 {IP-address}     //Allows ssh connection to compute node pi (If ssh exists on the Pi)
     exit                        //Exits ssh
+
+On the powerPi:
+
+    ./piPower -a -off     //Turns off all compute nodes
+
+Unplug the power from the RPi cluster so the fans shut off. 
+
+On the krakenPi:
+
+    ctrl+c        //Kills the kraken file. Make sure you're in the right window (alt+Fnumber}
+
+The Cluster should be shutdown now
+
+### krakenPi
+
+## Boot image
+
+    cd /home/pi/go/bin/boot
+
+The boot image for the pi is contained in the boot folder
+
+    ls -al initramfs.cpio.gz
+
+If you look at this output, this is a symlink pointing to an image file within the boot folder. To switch images, delete the initramfs.cpio.gz file, and re-symlink it to a new image file. This will switch the image the compute nodes boot off of. 
