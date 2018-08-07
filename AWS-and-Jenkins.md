@@ -47,3 +47,7 @@ The commands in the execute shell will be ran by Jenkins. These commands will ru
 If you are going to make changes to the launch scripts, if everything is integrated with Jenkins, the Jenkins user is the owner of those scripts. To make changes or even launch manually, switch to the Jenkins user:
 
     sudo su - jenkins -s/bin/bash
+
+Also make sure to sync with the s3 database
+
+    ./sync.sh       //In the folder with the sync.sh file
