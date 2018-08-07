@@ -16,10 +16,10 @@
 * [[Cluster Policies, users, and roles|Cluster-Policies,-Users,-and-Roles]]                          
 * [[Setting up the aws-pmix-scale-testing scripts|Setup]]                         
 * [[Launching CfnCluster using aws-pmix-scale-testing scripts|Launching-Cluster]]    
-* [[Cfncluster tips|Cfncluster-tips]]   
 * [[Integrating AWS and Jenkins|AWS-and-Jenkins]]
 * [[InfluxDB|InfluxDB]]
 * [[InfluxDB2|InfluxDB2]]
+* [[Cfncluster tips|Cfncluster-tips]]  
 * [[Upload to buckets|Bucket-uploads]]
 
 **Other**
