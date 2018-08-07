@@ -44,7 +44,7 @@ After these commands are ran, head onto the AWS EC2 console and check your EC2 i
 
 To shutdown the clusters manually, head back onto your terminal:
 
-    cfncluster delete {cfncluster_name}
+    cfncluster delete {clusterName}
 
 General instructions for launching a cluster
 https://d1.awsstatic.com/Projects/P4114756/deploy-elastic-hpc-cluster_project.pdf
