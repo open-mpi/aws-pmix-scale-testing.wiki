@@ -1,5 +1,7 @@
 At the time of writing this, for the ARM architecture, there wasn't an RPM we could use. So, as they say "we had to wing it" with tarballs. You'll most likely need to run a lot of these commands as root. I may have forgot something.
 
+### Setup
+
 Grab the nightly tarball from here (In the InfluxDB Time Series Data Storage box, select nightly and then at the bottom is an ARM link):
 
 https://portal.influxdata.com/downloads
