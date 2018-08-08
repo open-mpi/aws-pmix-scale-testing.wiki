@@ -8,7 +8,7 @@
 * [[Install OpenMPI on NFS RPi|OpenMPI-NFS-Raspberry-Pi]]
 * [[Mpirun stuff|Mpirun-stuff]]
 * [[Chroot|Chroot]]
-* [[Source RPM|Source RPM]]
+* [[Source RPM and Pi Images|Source-RPM-and-Pi-Images]]
 * [[RPi Bitscope Cluster|RPi-Bitscope-Cluster]]
 
 **AWS**
