@@ -2,6 +2,8 @@
 
 **Raspberry Pi (CentOS 7)**
 
+Side note, you might need to set up SSH keys for the Raspberry Pis
+
 * [[Install OpenMPI on RPi|OpenMPI-Raspberry-Pi]]
 * [[Install Java on RPi|Java-RPi-CentOS]]
 * [[Set up a NFS on RPi|NFS-Rpi]]
@@ -10,6 +12,8 @@
 * [[Chroot|Chroot]]
 * [[Source RPM and Pi Images|Source-RPM-and-Pi-Images]]
 * [[RPi Bitscope Cluster|RPi-Bitscope-Cluster]]
+* [[RPi Micro SD Cards|RPi-Micro-SD-Cards]]
+* [[Tiny Core|Tiny-Core]]
 
 **AWS**
 
